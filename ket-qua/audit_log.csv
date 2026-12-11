@@ -19,3 +19,6 @@ lo2,s01f44,p6,Cyclist,2,P2,Y,OK,,box,N,"CVAT D25-004-lo2 (h=0.92m, 20 diem): xac
 lo2,s01f44,p9,Car,2,P2,Y,OK,,box,N,"CVAT D25-004-lo2 (13.5m, 532 diem): box khop sat cum diem LiDAR va mat duong. Chot lo2 L-NONE."
 lo6,s05f41,p1,Car,3,P2,Y,OK,,all,Y,"CVAT D25-004-lo6-fixed Task 31 (pp_id=876, r=4.5m): day ha dz=-0.45m tu base -1.134m ve -1.584m (b-gz +0.184m), xac nhan giu lo6_fixed."
 lo6,s01f43,p19,Car,3,P2,Y,OK,,all,Y,"CVAT D25-004-lo6-fixed Task 31 (pp_id=996, r=6.4m): day ha dz=-0.45m tu base -1.300m ve -1.750m (b-gz +0.107m), xac nhan giu lo6_fixed."
+lo6,s01f56,p11,Car,2,P1,Y,E2,nang,all,Y,"CVAT D25-004-lo6 Task 30 (pp_id=573, r=9.2m): bay cao +0.476m; ha -0.453m khop mat dat."
+lo6,s02f34,p11,Car,2,P1,Y,E2,nang,all,Y,"CVAT D25-004-lo6 Task 30 (pp_id=929, r=19.5m): bay cao +0.488m; ha -0.454m khop mat dat."
+lo6,s01f43,p7,Cyclist,2,P1,Y,E2,nang,all,Y,"CVAT D25-004-lo6 Task 30 (pp_id=620, r=14.3m): bay cao +0.560m; ha -0.495m khop mat dat."
