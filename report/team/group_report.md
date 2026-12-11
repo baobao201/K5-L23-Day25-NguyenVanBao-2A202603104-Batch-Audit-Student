@@ -20,20 +20,24 @@
 
 | Lô | Chẩn đoán ban đầu (`L-*`) | Phép sửa giữ lại (`lo<n>_fixed.json`) | Kết quả QC (`n`, lỗi `nang`/`chinh`) | Quyết định ban đầu (`lock-d25`) | Quyết định cuối (`submit-d25`) | Nguyên nhân gốc |
 | --- | --- | --- | --- | --- | --- | --- |
-| `lo1` | | | | | | |
-| `lo2` | | | | | | |
-| `lo3` | | | | | | |
-| `lo4` | | | | | | |
-| `lo5` | | | | | | |
-| `lo6` | | | | | | |
+| `lo1` | `L-XY` (`Cyclist offset=0,321 m`, `E6=18`) | `lo1_fixed.json` (`--dx -0.4 --dy 0.4`, `220` box, `rechecked=Y`) | *(Chờ P2 chốt 9/9)* | `Release` | `<chờ sau T8>` | `quy trình` |
+| `lo2` | `L-NONE` (`Bus n=2 < 5`, sạch cấp lô) | Giữ `prelabel.json` gốc | *(Chờ P2 chốt 8/8)* | `Release` | `<chờ sau T8>` | `-` |
+| `lo3` | `L-YAW` (`7/10` cặp song song ngược `>135°`) | `lo3_fixed.json` (`--class Cyclist --dyaw 3.1416`, `38` box) | *(Chờ P3 chốt 9/9)* | `Release` | `<chờ sau T8>` | `nhãn` |
+| `lo4` | `L-SIZE` (`Car 0/135` Bảng 4.3, `E3=48`) | `lo4_fixed.json` (`--class Car --scale-* 1.16 --keep-base`, `rechecked=Y`) | *(Chờ P3 chốt 11/11)* | `Release` | `<chờ sau T8>` | `quy trình` |
+| `lo5` | `L-NONE` (lỗi lẻ `E6` box ma model) | Giữ `prelabel.json` gốc | `11/11` (`0` `nang`, `10` `chinh`: `9 E6 + 1 E2`) | `Release` | `<chờ sau T8>` | `-` |
+| `lo6` | `L-Z` (`Car b-gz=+0,518 m`, `E2=135/192`) | `lo6_fixed.json` (`--dz -0.45`, `192` box, `rechecked=Y`) | `12/12` (`0` `nang`, `8` `chinh`: `8 E6`) | `Release` | `<chờ sau T8>` | `quy trình` |
+
+- **Ngân sách mở box (`audit_log.csv`):** **`25 / 40`** lượt (`P1: 3`, `P2: 7`, `P3: 8`, `P4: 7`), còn dư `15` lượt.
+- **Kết quả script sau sửa (`batch_report_sau_sua.json`):** Cả `6/6` lô đều về **`L-NONE`**.
 
 ## 3. Dẫn chứng trong thư mục bài nộp
 
 - Thư mục bài nộp: [ket-qua/](../../ket-qua/)
 - Kế hoạch & ngân sách: `ket-qua/audit_plan.md` · `ket-qua/audit_log.csv` · `ket-qua/fix_log.csv`
 - Script & chẩn đoán: `src/batch_checks.py` · `ket-qua/batch_report.json` · `ket-qua/batch_report_sau_sua.json` · `ket-qua/script_note.md`
-- Mốc đối chiếu & lỗi model: `ket-qua/prelabel_report.md` · `ket-qua/model_defect_report.md` · `ket-qua/tickets/`
+- Mốc đối chiếu & lỗi model: `ket-qua/prelabel_report.md` · `ket-qua/model_defect_report.md` · `ket-qua/tickets/TK-1.md`, `TK-2.md`, `TK-3.md`
 - QC, quyết định & phản biện: `ket-qua/qc.csv` · `ket-qua/decision.md` · `ket-qua/diagnosis.json` · `ket-qua/present.pdf` (và `ket-qua/verdict_revised.json` nếu có)
+- Báo cáo cá nhân: `101_NguyenVanBao.md`, `102_HoTrungKien.md`, `103_VuDuyKhanh.md`, `104_NguyenTuanDiep.md`
 
 ## 4. Kết luận sau phản biện và điều nhóm bỏ sót
 
