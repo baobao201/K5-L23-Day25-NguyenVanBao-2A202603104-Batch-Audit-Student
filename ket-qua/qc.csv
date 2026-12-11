@@ -16,26 +16,26 @@ lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6b
 lo2,s04f12,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
 lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
 lo2,s05f28,p15,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo3,s01f33,p23,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f14,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f14,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p14,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s03f45,p19,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s04f59,p9,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f12,p4,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f12,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo3,s05f12,p25,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,
-lo4,s02f06,p12,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s02f06,p14,Cyclist,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s02f06,p31,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s03f52,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s03f52,p19,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s03f52,p42,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s04f07,p8,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s04f07,p25,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s04f27,p2,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s04f27,p6,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
-lo4,s05f09,p22,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,
+lo3,s01f33,p23,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6091. Kích thước 1,877 × 0,651 × 1,623 m, 126 điểm trong box, đáy -1,313 m. Nền hai dải bên box: -1,225 m và -1,190 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s03f14,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6114. Kích thước 4,490 × 1,792 × 1,469 m, 1223 điểm trong box, đáy -1,930 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): -1,720 m và thiếu. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s03f14,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6123. Kích thước 4,197 × 1,803 × 1,434 m, 1144 điểm trong box, đáy -1,651 m. Nền hai dải bên box: -1,711 m và -1,716 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s03f45,p14,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E2,chinh,"CVAT job 53, shape 6139. Đáy −2,620 m. Mặt phẳng nền ước lượng từ hai vành 1,25 m và 2,5 m có z −2,066 m và −2,069 m. Đáy thấp hơn khoảng 0,55 m, vượt ngưỡng 0,30 m."
+lo3,s03f45,p19,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6144. Kích thước 3,981 × 1,736 × 1,517 m, 17 điểm trong box, đáy -1,963 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): thiếu và thiếu. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s04f59,p9,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6175. Kích thước 1,951 × 0,666 × 1,734 m, 137 điểm trong box, đáy -1,594 m. Nền hai dải bên box: -0,974 m và -1,421 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s05f12,p4,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6188. Kích thước 1,947 × 0,582 × 1,698 m, 67 điểm trong box, đáy -2,217 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): thiếu và -2,254 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s05f12,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6207. Kích thước 3,993 × 1,703 × 1,509 m, 65 điểm trong box, đáy -1,517 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): thiếu và thiếu. Chờ xác nhận vật thể, hướng và che khuất."
+lo3,s05f12,p25,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,,,,"P3 mở CVAT job 53, shape 6209. Kích thước 3,976 × 1,736 × 1,494 m, 160 điểm trong box, đáy -1,624 m. Nền hai dải bên box: -1,756 m và -1,789 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s02f06,p12,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P3,E3,nhe,"CVAT job 52, shape 5910. Car cao 1,355 m, thấp hơn cận 1,40 m trong Bảng 4.3 khoảng 0,045 m. P4 cũng ghi E3 nhẹ ở vòng 3 trên box này."
+lo4,s02f06,p14,Cyclist,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 5912. Kích thước 2,001 × 0,704 × 1,827 m, 56 điểm trong box, đáy -2,083 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): thiếu và thiếu. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s02f06,p31,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 5929. Kích thước 4,080 × 1,818 × 1,516 m, 486 điểm trong box, đáy -1,737 m. Nền hai dải bên box: -1,731 m và -1,729 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s03f52,p9,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P3,E2,chinh,"CVAT job 52, shape 5967. Đáy −0,865 m. Nền ước lượng trong vành 2,5 m ở −1,386 m (11 ô, đủ 4 góc phần tư). Đáy cao hơn 0,52 m, tương ứng +0,54 m khi dùng vành 4 m."
+lo4,s03f52,p19,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P3,E3,nhe,"CVAT job 52, shape 5977. Car rộng 1,650 m, thấp hơn cận 1,70 m trong Bảng 4.3 khoảng 0,050 m. Dài 3,944 m và cao 1,455 m."
+lo4,s03f52,p42,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 6000. Kích thước 3,958 × 1,781 × 1,522 m, 696 điểm trong box, đáy -1,635 m. Nền hai dải bên box (thiếu nếu dưới 8 điểm): -1,752 m và thiếu. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s04f07,p8,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P3,E2,nang,"CVAT job 52, shape 6008. Đáy −0,191 m. Nền ước lượng trong vành 1,25 m và 2,5 m ở −1,756 m và −1,799 m. Đáy cao hơn nền hơn 1,56 m, vượt chiều cao box 1,505 m."
+lo4,s04f07,p25,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,P3,E3,nhe,"CVAT job 52, shape 6025. Car rộng 1,647 m, thấp hơn cận 1,70 m trong Bảng 4.3 khoảng 0,053 m. Dài 3,827 m và cao 1,433 m."
+lo4,s04f27,p2,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 6029. Kích thước 4,728 × 1,855 × 1,640 m, 1162 điểm trong box, đáy -1,558 m. Nền hai dải bên box: -1,750 m và -1,750 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s04f27,p6,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 6033. Kích thước 4,588 × 1,757 × 1,558 m, 545 điểm trong box, đáy -1,717 m. Nền hai dải bên box: -1,673 m và -1,698 m. Chờ xác nhận vật thể, hướng và che khuất."
+lo4,s05f09,p22,Car,129e852481d43b9f36402c52491f627811bb9e975ae247a86928c4a62c95d698,,,,"P3 mở CVAT job 52, shape 6066. Kích thước 4,237 × 1,781 × 1,660 m, 160 điểm trong box, đáy -1,669 m. Nền hai dải bên box: -1,723 m và -1,692 m. Chờ xác nhận vật thể, hướng và che khuất."
 lo5,s01f18,p1,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,chinh,"Box ma (da xoa tren CVAT D25-004-lo5 Job 27; score=0.513, pts=856)"
 lo5,s01f18,p23,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,chinh,"Box ma (da xoa tren CVAT D25-004-lo5 Job 27; score=0.178, pts=75)"
 lo5,s01f18,p27,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E6,chinh,"Box ma (da xoa tren CVAT D25-004-lo5 Job 27; score=0.174, pts=7)"
