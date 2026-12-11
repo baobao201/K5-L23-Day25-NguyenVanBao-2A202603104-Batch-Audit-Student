@@ -13,17 +13,9 @@
   },
   {
     "lot": "lo3",
-    "flag": true,
-    "type": "L-YAW",
-    "evidence": {
-      "cyclist_car_pairs_8m": 17,
-      "opposite_gt_135": 7,
-      "aligned_lt_45": 3,
-      "opp_rate_all": 0.412,
-      "opp_rate_parallel": 0.7,
-      "note": "Can mo anh camera >= 2 box Cyclist de xac nhan dau/duoi"
-    },
-    "rule": "batch_rule_yaw"
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
   },
   {
     "lot": "lo4",
