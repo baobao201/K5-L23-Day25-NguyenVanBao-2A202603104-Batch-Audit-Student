@@ -12,7 +12,7 @@
       "evidence": "batch_report.json (batch_rule_xy): Cyclist median_dxy=(+0.213,-0.240)m, offset=0.321m (n=65); Pedestrian offset=0.324m (n=7); E6=18/219. CVAT P2 (audit_log.csv, TK-2: s05f39:p15, s05f39:p43, s03f49:p11) xac nhan dich dong loat. Sau sua dx=-0.4, dy=+0.4 (lo1_fixed.json): batch_report_sau_sua.json ve L-NONE, offset_xy_cyclist=0.021m, E6 giam 18->5.",
       "verdict": "Release",
       "root_cause": "quy trình",
-      "opened": 3,
+      "opened": 5,
       "final_file": "lo1_fixed.json"
     },
     "lo2": {
@@ -23,7 +23,7 @@
       "evidence": "batch_report.json & batch_report_sau_sua.json deu L-NONE (114 box <=50m; Bus n=2 < 5 khong ket luan loi ca lo). Car lwh trung vi 4.39x1.83x1.56m, base=-1.753m (gd=+0.079m), E6=0%. P2 mo kiem 2 box (audit_log.csv) xac nhan sach. Giu nguyen prelabel.json goc.",
       "verdict": "Release",
       "root_cause": "",
-      "opened": 2,
+      "opened": 4,
       "final_file": ""
     },
     "lo3": {
