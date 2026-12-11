@@ -8,3 +8,7 @@ lo4,s04f27,p1,Car,2,P3,Y,E3,chinh,class,Y,"Job 51, pp_id 691. Trong cụm 575 đ
 lo5,s01f40,p29,Pedestrian,2,P4,Y,E6,chinh,box,N,"CVAT Job 27 (pp_id=634): box ma, khong co nguoi di bo that, khong phai loi L-Z ca lo."
 lo5,s01f18,p9,Car,2,P4,Y,E6,chinh,box,N,"CVAT Job 27 (pp_id=338): box ma (0 diem LiDAR), xac nhan loi le cua model."
 lo5,s01f18,p4,Car,2,P4,Y,E3,nhe,box,N,"CVAT Job 27 (pp_id=578): xe that khop huong (dyaw=1.0 deg) va day (-0.11m), chi noi rong +0.30m (16.9%). Chot lo5 L-NONE."
+lo4,s02f06,p12,Car,3,P4,Y,E3,nhe,box,Y,"CVAT lo4_fixed Job 29 (pp_id=726): dai x1.16 khop 0.00m; chi ha day -0.14m (<0.30m) va noi rong +0.24m om guong. Xac nhan giu lo4_fixed."
+lo4,s03f52,p14,Car,3,P4,Y,E3,nhe,box,Y,"CVAT lo4_fixed Job 29 (pp_id=792): dai/cao x1.16 khop 0.00m; ha day nhe -0.04m va noi rong +0.14m om guong. Xac nhan giu lo4_fixed."
+lo3,s03f45,p2,Cyclist,3,P4,Y,E1,nang,class,N,"CVAT lo3 Job 30 (pp_id=277, r=8.3m): xac nhan tren camera bi nguoc huong 165.6 deg (173.6 -> 8.0 deg), khang dinh L-YAW tren Cyclist."
+lo3,s01f33,p3,Cyclist,3,P4,Y,E6,chinh,box,N,"CVAT lo3 Job 30 (pp_id=439, r=8.6m): box ma khong co vat that, da xoa khi kiem."
