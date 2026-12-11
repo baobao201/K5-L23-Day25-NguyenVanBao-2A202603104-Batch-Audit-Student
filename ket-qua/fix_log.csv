@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo4,class,Car,scale-l/scale-w/scale-h; keep-base,1.16/1.16/1.16; yes,Hai box vòng 2 ở s04f07:p2 và s04f27:p1 cắt cụm bề mặt. Nhân đều ba cạnh và giữ đáy.,135,Đạt Bảng 4.3: 0/135. E3 Car: 48. E2 Car: 36. L-SIZE.,"Đạt Bảng 4.3: 71/135. E3 Car: 1. E2 Car: 39. L-NONE. Trung vị đáy −1,699 m. Bản đã lưu: lo4_fixed.json.",N
