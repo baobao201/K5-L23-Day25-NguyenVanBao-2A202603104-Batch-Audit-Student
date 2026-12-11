@@ -1,11 +1,11 @@
 # Quyết định cho 6 batch · Nhóm 004
 
-Seed QC: `random.seed("004")` · lệnh: `python scripts/qc_sample.py draw data --group 004 --fixed ket-qua --out ket-qua/qc.csv` · số box: `<CHỜ ĐIỀN TỪ qc_sample.py summary SAU T6, >= 60>`
+Seed QC: `random.seed("004")` · lệnh: `python scripts/qc_sample.py draw data --group 004 --fixed ket-qua --out ket-qua/qc.csv` · số box: `60` (`lo1: 9, lo2: 8, lo3: 9, lo4: 11, lo5: 11, lo6: 12`)
 
 | Batch | Quyết định | Lỗi hàng loạt | Số lỗi `chinh` trong mẫu | Số lỗi `nang` | Nguyên nhân gốc | Số liệu |
 |---|---|---|---:|---:|---|---|
-| lo1 | Release | L-XY | `<QC_LO1_CHINH>` | `<QC_LO1_NANG>` | quy trình | Đã sửa `lo1_fixed.json` (`--dx -0.4 --dy 0.4`, `220` box); `batch_report_sau_sua.json` về `L-NONE`, `offset_xy_cyclist` giảm `0,321 → 0,021 m`, `E6` giảm `18 → 5`. |
-| lo2 | Release | L-NONE | `<QC_LO2_CHINH>` | `<QC_LO2_NANG>` | - | Lô sạch ở cả 2 lần chạy script (`114` box `≤ 50 m`; `Bus n=2 < 5` không kết luận lỗi cả lô); P2 mở kiểm `2` box xác nhận sạch; giữ nguyên `prelabel.json` gốc. |
+| lo1 | Release | L-XY | 3 | 0 | quy trình | Đã sửa `lo1_fixed.json` (`--dx -0.4 --dy 0.4`, `220` box); `batch_report_sau_sua.json` về `L-NONE`, `offset_xy_cyclist` giảm `0,321 → 0,021 m`, `E6` giảm `18 → 5`. QC `9` box (`gợi ý Release`): `6 OK`, `2 E6 chinh` (box ma quanh xe ego), `1 E2 chinh` (`0 E7` — lỗi `L-XY` đã khắc phục hoàn toàn). |
+| lo2 | Release | L-NONE | 2 | 0 | - | Lô sạch ở cả 2 lần chạy script (`114` box `≤ 50 m`; `Bus n=2 < 5` không kết luận lỗi cả lô); P2 mở kiểm `2` box xác nhận sạch; giữ nguyên `prelabel.json` gốc. QC `8` box (`gợi ý Release`): `5 OK`, `1 E2 chinh`, `1 E3 chinh`, `1 E3 nhe` (lỗi chính `25,0%`). |
 | lo3 | Release | L-YAW | 5 | 0 | nhãn | P4 xác nhận trực quan `s03f45:p2` ngược `165,6°`; đã sửa `lo3_fixed.json` (`--class Cyclist --dyaw 3.1416`, `38` box); `opp_rate_parallel` giảm `0,700 → 0,300` (`7/10 → 3/10`), `opp_rate_all` giảm `0,412 → 0,176`, `batch_report_sau_sua.json` về `L-NONE`. QC `9` box: `3 OK`, `3 E6 chinh`, `1 E2 chinh`, `1 E3 chinh`, `1 E8 nhe` (`0 E1` — `3/9 E6` là box ma chung của model, không còn lỗi `L-YAW`). |
 | lo4 | Release | L-SIZE | 1 | 1 | quy trình | Đã sửa `lo4_fixed.json` (`--class Car --scale-l/w/h 1.16 --keep-base`, `135` box); `batch_report_sau_sua.json` về `L-NONE`, đạt Bảng 4.3 tăng `0 → 71/135`, `E3 Car` giảm `48 → 1`; P4 xác minh Vòng 3 `rechecked=Y`. QC `11` box (`gợi ý Release`): `6 OK`, `1 E2 nang`, `1 E2 chinh`, `3 E3 nhe` (lỗi chính `18,2%`). |
 | lo5 | Release | L-NONE | 10 | 0 | - | Lô sạch không bị cài lỗi cả lô (`Car` Bảng 4.3 `69,1%`, `E3=0%`, `Cyclist gd=+0,026 m`); giữ nguyên `prelabel.json` gốc. Trong `11` box QC (`9 E6 + 1 E2 + 1 OK`), các box ma `E6` (`score` thấp, trung vị `0,319`) là lỗi chung của model PointPillars lặp đều ở mọi lô (`lo1/lo3/lo4/lo5/lo6` đều có `~45–60` box `score < 0,5`), không phải lỗi cả lô `L-*` nên vẫn chọn `Release` và ghi nhận ở báo cáo lỗi model. |
