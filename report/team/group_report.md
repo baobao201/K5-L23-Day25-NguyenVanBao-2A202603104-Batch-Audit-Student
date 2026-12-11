@@ -22,8 +22,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `lo1` | `L-XY` (`Cyclist offset=0,321 m`, `E6=18`) | `lo1_fixed.json` (`--dx -0.4 --dy 0.4`, `220` box, `rechecked=Y`) | *(Chờ P2 chốt 9/9)* | `Release` | `<chờ sau T8>` | `quy trình` |
 | `lo2` | `L-NONE` (`Bus n=2 < 5`, sạch cấp lô) | Giữ `prelabel.json` gốc | *(Chờ P2 chốt 8/8)* | `Release` | `<chờ sau T8>` | `-` |
-| `lo3` | `L-YAW` (`7/10` cặp song song ngược `>135°`) | `lo3_fixed.json` (`--class Cyclist --dyaw 3.1416`, `38` box) | *(Chờ P3 chốt 9/9)* | `Release` | `<chờ sau T8>` | `nhãn` |
-| `lo4` | `L-SIZE` (`Car 0/135` Bảng 4.3, `E3=48`) | `lo4_fixed.json` (`--class Car --scale-* 1.16 --keep-base`, `rechecked=Y`) | *(Chờ P3 chốt 11/11)* | `Release` | `<chờ sau T8>` | `quy trình` |
+| `lo3` | `L-YAW` (`7/10` cặp song song ngược `>135°`) | `lo3_fixed.json` (`--class Cyclist --dyaw 3.1416`, `38` box) | `9/9` (`0` `nang`, `5` `chinh`: `3 E6, 1 E2, 1 E3`; `3 OK`, `1 E8 nhe`) | `Release` | `<chờ sau T8>` | `nhãn` |
+| `lo4` | `L-SIZE` (`Car 0/135` Bảng 4.3, `E3=48`) | `lo4_fixed.json` (`--class Car --scale-* 1.16 --keep-base`, `rechecked=Y`) | `11/11` (`1` `nang`, `1` `chinh`: `2 E2`; `6 OK`, `3 E3 nhe`) | `Release` | `<chờ sau T8>` | `quy trình` |
 | `lo5` | `L-NONE` (lỗi lẻ `E6` box ma model) | Giữ `prelabel.json` gốc | `11/11` (`0` `nang`, `10` `chinh`: `9 E6 + 1 E2`) | `Release` | `<chờ sau T8>` | `-` |
 | `lo6` | `L-Z` (`Car b-gz=+0,518 m`, `E2=135/192`) | `lo6_fixed.json` (`--dz -0.45`, `192` box, `rechecked=Y`) | `12/12` (`0` `nang`, `8` `chinh`: `8 E6`) | `Release` | `<chờ sau T8>` | `quy trình` |
 
