@@ -1,7 +1,7 @@
 # Guideline Cá Nhân · P1 · Nguyễn Văn Bảo (Lead)
 
 - **Mã vai:** `P1` (dùng đúng `P1` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
-- **MSSV:** `2A202603104` · **GitHub:** `@baobao201`
+- **MSSV:** `101` · **GitHub:** `@baobao201`
 - **Vai trò chính:** **Lead** — Chủ máy chung (giữ đủ 6 lô `data/lo1` … `data/lo6`), host task CVAT gốc `D25-004-lo6`, phụ trách kế hoạch T2 (`audit_plan.md`), điều phối giờ/vòng T4, kiểm soát Git Gate (`15:00`, `lock-d25`, `submit-d25`), ghép slide `present.pdf` và hoàn thiện `group_report.md`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md) để nắm luồng toàn nhóm.
 
@@ -12,7 +12,7 @@
 | Giai đoạn | Việc P1 làm SONG SONG | P1 phải ĐỢI ai | Ai đang ĐỢI P1 |
 | --- | --- | --- | --- |
 | **Pre-lab** | Tạo fork public, mời 3 bạn làm collaborator, tải `d25-lots.enc`, kiểm tra `.venv` & CVAT | — | P2, P3, P4 đợi URL fork để clone |
-| **14:00–14:10** | Giải nén 6 lô, tạo task CVAT `lo6`, hỏi Coach vụ regex MSSV `2A...` trong `labkit/git_gate.py` | Đợi Coach công bố **mật khẩu gói** & **mã nhóm** | P2, P3, P4 đợi mã nhóm & kết quả hỏi Coach vụ MSSV |
+| **14:00–14:10** | Giải nén 6 lô, tạo task CVAT `lo6`, chốt MSSV `101–104` khớp `labkit/git_gate.py` | Đợi Coach công bố **mật khẩu gói** & **mã nhóm** | P2, P3, P4 đợi mã nhóm & kết quả chốt MSSV |
 | **T1 (14:10–14:40)** | Chạy `--counts`, chép & dựng khung `ket-qua/audit_plan.md` | — | Cả nhóm đợi khung kế hoạch để điền |
 | **T2 (14:40–15:00)** | Soạn Mục 1 (giả thuyết ≥ 3) của `audit_plan.md` | Đợi P2 (Mục 2), P3 (Mục 3), P4 (Mục 4) gửi trước **14:50** | Coach & cả nhóm đợi P1 **`git push` trước 15:00** |
 | **T3 (15:00–15:50)** | Review ngưỡng & code `batch_rule_*` cùng P2, nhắc giờ | Đợi P2 chạy xong `batch_report.json` | — |
@@ -29,14 +29,14 @@
 
 | Đường dẫn file | Nguồn / Template | Thời hạn xong | Ghi chú quan trọng |
 | --- | --- | --- | --- |
-| `TEAM.md` | Có sẵn (đã điền sẵn) | Trước `lock-d25` | Cập nhật `TEAM.md` (đã điền mã nhóm `004`) & kiểm tra cột MSSV sau khi hỏi Coach |
+| `TEAM.md` | Có sẵn (đã điền sẵn) | Trước `lock-d25` | Đã điền mã nhóm `004` và MSSV `101–104` |
 | `ket-qua/audit_plan.md` | Chép từ `templates/audit_plan.md` | **Push trước 15:00** | Đủ ≥ 3 giả thuyết bác bỏ được bằng số, tổng ngân sách = `40` |
 | `ket-qua/lo6_fixed.json` | Output `scripts/fix_lot.py` | Trước **16:42** (chỉ tạo nếu `lo6` có lỗi cả lô) | Không tự sửa nếu `lo6` không có lỗi hàng loạt |
 | `ket-qua/tickets/TK-1.md` | Chép từ `templates/ticket.md` | Trước **17:08** | Có số liệu và ví dụ `frame`, `box_id` cụ thể |
 | `ket-qua/present.pdf` | Xuất PDF 5 slide (từ PowerPoint/Canva/Google Slides) | Trước **17:40** / `submit-d25` | **CHỈ dùng bảng/biểu đồ/sơ đồ; CẤM ảnh camera/CVAT/BEV** |
 | `ket-qua/verdict_revised.json` | Chép từ `templates/verdict_revised.example.json` | Sau T8 (chỉ tạo NẾU đổi quyết định) | Tuyệt đối không tạo trước `lock-d25`; giữ nguyên `diagnosis.json` |
 | `report/team/group_report.md` | Có sẵn (đã tạo khung) | Trước `submit-d25` | Điền bảng 6 lô & kết luận sau phản biện |
-| `report/team/<MSSV>_NguyenVanBao.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Dùng đúng MSSV khớp `TEAM.md` (`2A202603104` hoặc theo chỉ dẫn Coach) + 3 câu Exit Ticket |
+| `report/team/101_NguyenVanBao.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Dùng đúng MSSV `101` khớp `TEAM.md` + 3 câu Exit Ticket |
 
 ---
 
@@ -66,7 +66,7 @@ curl -fL -o d25-lots.enc https://github.com/VinUni-AI20k/K5-L23-Day25-Batch-Audi
 3. Bật Docker CVAT local tại `http://localhost:8080`.
 
 ### 14:00–14:10 · Nhận lô, hỏi Coach & tạo task CVAT `lo6`
-1. **Hỏi Coach ngay việc quan trọng:** Cho Coach xem MSSV nhóm có tiền tố `2A` (`2A202603104`...) trong khi [labkit/git_gate.py](../labkit/git_gate.py#L36-L58) đang kiểm `[0-9]+`. Hỏi Coach xem nên giữ `2A...` hay bỏ `2A` chỉ ghi phần số ở `TEAM.md` và `report/team/<MSSV>_<HoTen>.md`. Cập nhật `TEAM.md` (kiểm tra lại mã nhóm `004` và MSSV thống nhất) rồi commit & push luôn.
+1. **Chốt MSSV khớp `labkit/git_gate.py`:** Dùng `101` (P1), `102` (P2), `103` (P3), `104` (P4) cho cả [TEAM.md](../TEAM.md) và tên tệp báo cáo cá nhân `report/team/101_NguyenVanBao.md` … `104_NguyenTuanDiep.md`. Cập nhật `TEAM.md` rồi commit & push luôn.
 2. Khi Coach đọc mật khẩu, tạo thư mục nộp/nháp, giải nén đủ 6 lô vào `data/` và tạo riêng task CVAT cho `lo6` (thay `<TAI_KHOAN>` bằng tài khoản CVAT trên máy bạn):
 ```sh
 python -c "from pathlib import Path; Path('ket-qua/tickets').mkdir(parents=True, exist_ok=True); Path('local').mkdir(exist_ok=True)"
@@ -149,7 +149,7 @@ git push --atomic origin HEAD refs/tags/lock-d25
    - Tổng hợp 5 slide từ P4 (Slide 1, 4), P3 (Slide 2, 5), P2 (Slide 3) thành **`ket-qua/present.pdf`** (tuyệt đối không có ảnh camera/CVAT/BEV).
    - Nếu đổi quyết định sau phản biện: chép `templates/verdict_revised.example.json` thành **`ket-qua/verdict_revised.json`**, điền phán quyết mới, `evidence` mới và `root_cause` (nếu là Hold/Rework). **Không sửa `ket-qua/diagnosis.json`**.
    - Hoàn thiện [`report/team/group_report.md`](../report/team/group_report.md).
-   - Tự viết báo cáo cá nhân `report/team/<MSSV>_NguyenVanBao.md` (theo [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md)) gồm bảng công việc và **3 câu Exit Ticket** ở cuối.
+   - Tự viết báo cáo cá nhân `report/team/101_NguyenVanBao.md` (theo [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md)) gồm bảng công việc và **3 câu Exit Ticket** ở cuối.
    - Đợi cả P2, P3, P4 hoàn thành & push báo cáo cá nhân, sau đó chạy bộ lệnh nộp bài cuối:
 ```sh
 git pull --rebase

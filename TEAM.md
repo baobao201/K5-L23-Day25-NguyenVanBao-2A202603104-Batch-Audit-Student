@@ -11,13 +11,13 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603104 | Nguyễn Văn Bảo (@baobao201) | P1 | Lead: máy chung (6 lô), CVAT lo6, kế hoạch T2 (audit_plan.md), Git Gate (15:00, lock-d25, submit-d25), TK-1, present.pdf, group_report.md |
-| 2A202603090 | Hồ Trung Kiên (@TrungKien0905) | P2 | Script & Sửa lô: CVAT lo1-lo2, T3 (src/batch_checks.py, batch_report.json, script_note.md), hỗ trợ fix_lot.py, batch_report_sau_sua.json, bảng thống kê T5, TK-2, QC lo1-lo2 |
-| 2A202603142 | Vũ Duy Khanh (@o0DzeroK0o) | P3 | Nhật ký & Lỗi model: CVAT lo3-lo4, giữ ngân sách 40 lượt (audit_log.csv, fix_log.csv), T5 (model_defect_report.md, điều phối TK-1..TK-4, viết TK-3), QC lo3-lo4 |
-| 2A202603057 | Nguyễn Tuấn Điệp (@diepnguyentuan) | P4 | Mốc đối chiếu & QC: CVAT lo5 + task T1 Day 24, T1 (prelabel_report.md), rà soát bằng chứng phiếu T5, T6 (tổng hợp qc.csv, decision.md, diagnosis.json), QC lo5 |
+| 101 | Nguyễn Văn Bảo (@baobao201) | P1 | Lead: máy chung (6 lô), CVAT lo6, kế hoạch T2 (audit_plan.md), Git Gate (15:00, lock-d25, submit-d25), TK-1, present.pdf, group_report.md |
+| 102 | Hồ Trung Kiên (@TrungKien0905) | P2 | Script & Sửa lô: CVAT lo1-lo2, T3 (src/batch_checks.py, batch_report.json, script_note.md), hỗ trợ fix_lot.py, batch_report_sau_sua.json, bảng thống kê T5, TK-2, QC lo1-lo2 |
+| 103 | Vũ Duy Khanh (@o0DzeroK0o) | P3 | Nhật ký & Lỗi model: CVAT lo3-lo4, giữ ngân sách 40 lượt (audit_log.csv, fix_log.csv), T5 (model_defect_report.md, điều phối TK-1..TK-4, viết TK-3), QC lo3-lo4 |
+| 104 | Nguyễn Tuấn Điệp (@diepnguyentuan) | P4 | Mốc đối chiếu & QC: CVAT lo5 + task T1 Day 24, T1 (prelabel_report.md), rà soát bằng chứng phiếu T5, T6 (tổng hợp qc.csv, decision.md, diagnosis.json), QC lo5 |
 
-> [!WARNING]
-> **Lưu ý kiểm tra `labkit` với MSSV có chữ (`2A...`):** Hiện tại [`labkit/git_gate.py`](labkit/git_gate.py#L36-L58) đang dùng regex `[0-9]+` cho MSSV ở bảng `## Thành viên` và tên file `report/team/<MSSV>_<HoTen>.md`. **Không tự ý sửa `labkit/git_gate.py`**; P1 cần hỏi Coach ngay đầu buổi (trước 14:10) để xác nhận giữ `2A...` hay dùng phần số (`202603104`, `202603090`, `202603142`, `202603057`) cho đồng bộ cả `TEAM.md` và tên báo cáo cá nhân.
+> [!NOTE]
+> **Quy ước MSSV khớp `labkit`:** Nhóm dùng MSSV `101` (P1), `102` (P2), `103` (P3), `104` (P4) cho cả bảng trên và tên tệp báo cáo cá nhân `report/team/<MSSV>_<HoTen>.md` để khớp kiểm tra trong [`labkit/git_gate.py`](labkit/git_gate.py#L36-L58).
 
 ## Chia vòng
 

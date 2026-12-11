@@ -1,4 +1,4 @@
-# Ghi chú script · Nhóm <MÃ_NHÓM>
+# Ghi chú script · Nhóm 004
 
 1. **Quy tắc đo cả batch bắt được gì, với ngưỡng nào:**
    - `batch_rule_base` (`L-Z`): Tính đồng thời độ lệch trung vị đáy box so với `REF_BASE` và so với mặt đất cục bộ `ctx.ground_z(box)` cho các class có `n >= 5` và `n_ground >= 5`. Gắn cờ khi `|median(base - ground_z)| > 0,35 m` **và** `|median(base) - REF_BASE| > 0,35 m`.

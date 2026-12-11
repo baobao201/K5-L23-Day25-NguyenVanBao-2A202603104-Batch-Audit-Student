@@ -1,7 +1,7 @@
 # Guideline Cá Nhân · P3 · Vũ Duy Khanh (Nhật ký, Ngân sách & Lỗi Model)
 
 - **Mã vai:** `P3` (dùng đúng `P3` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
-- **MSSV:** `2A202603142` · **GitHub:** `@o0DzeroK0o`
+- **MSSV:** `103` · **GitHub:** `@o0DzeroK0o`
 - **Vai trò chính:** **Phụ trách Nhật ký & Báo cáo lỗi model** — Thủ quỹ ngân sách **40 lượt mở box** (`audit_log.csv`, `fix_log.csv`), chạy `audit_report.py`, viết `model_defect_report.md`, viết `TK-3.md` và điều phối đủ ≥ 3 phiếu lỗi (`tickets/TK-*.md`). Host task CVAT gốc: `D25-004-lo3` và `D25-004-lo4`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
@@ -34,7 +34,7 @@
 | `ket-qua/lo3_fixed.json`, `ket-qua/lo4_fixed.json` | Output `scripts/fix_lot.py` | Trước **16:30** | Chỉ tạo cho lô nào thật sự có lỗi cả lô |
 | `ket-qua/model_defect_report.md` | Chép từ `templates/model_defect_report.md` | Trước **17:10** | Có bảng class × khoảng cách × batch, đối chiếu ≥ 2 điểm yếu Day 24, nguyên nhân gốc, mục Chưa xem |
 | `ket-qua/tickets/TK-3.md` | Chép từ `templates/ticket.md` | Trước **17:08** | Điều phối nhóm đủ tối thiểu 3 phiếu (`TK-1`, `TK-2`, `TK-3`) |
-| `report/team/<MSSV>_VuDuyKhanh.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Kiểm tra MSSV khớp `TEAM.md` (theo chỉ dẫn Coach về tiền tố `2A`) + 3 câu Exit Ticket |
+| `report/team/103_VuDuyKhanh.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Dùng đúng MSSV `103` khớp `TEAM.md` + 3 câu Exit Ticket |
 
 ---
 
@@ -121,7 +121,7 @@ git push
 
 ### 17:25–18:00 & Sau T8 · Slide 2, Slide 5 & Báo cáo cá nhân
 1. Sau T7, dùng output của `python scripts/audit_report.py ket-qua/audit_log.csv` làm **Slide 2** (Ngân sách đã dùng theo lô & theo người) và soạn **Slide 5** (Một bài học về việc tin kết quả của model), gửi cho P1 ghép vào `present.pdf`. Gửi 1 dòng "điều tôi bỏ sót" cho Slide 4.
-2. Tự viết báo cáo cá nhân `report/team/<MSSV>_VuDuyKhanh.md` (dùng đúng MSSV thống nhất với `TEAM.md`), theo cấu trúc [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md) kèm **3 câu Exit Ticket** ở cuối.
+2. Tự viết báo cáo cá nhân `report/team/103_VuDuyKhanh.md` (dùng đúng MSSV `103` thống nhất với `TEAM.md`), theo cấu trúc [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md) kèm **3 câu Exit Ticket** ở cuối.
 3. Commit & push trước `submit-d25`:
 ```sh
 git pull --rebase

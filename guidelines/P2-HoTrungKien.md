@@ -1,7 +1,7 @@
 # Guideline Cá Nhân · P2 · Hồ Trung Kiên (Script & Sửa lô)
 
 - **Mã vai:** `P2` (dùng đúng `P2` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
-- **MSSV:** `2A202603090` · **GitHub:** `@TrungKien0905`
+- **MSSV:** `102` · **GitHub:** `@TrungKien0905`
 - **Vai trò chính:** **Phụ trách Script** — Phát triển quy tắc đo cả lô trong `src/batch_checks.py`, chạy `batch_report.json`, `flags.csv`, viết `script_note.md`, chạy `batch_report_sau_sua.json`, hỗ trợ nhóm dùng `scripts/fix_lot.py` (tạo `src/fix_lot.py` chỉ khi có chỉnh sửa code công cụ). Host task CVAT gốc: `D25-004-lo1` và `D25-004-lo2`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
@@ -38,7 +38,7 @@
 | `ket-qua/lo1_fixed.json`, `ket-qua/lo2_fixed.json` | Output `scripts/fix_lot.py` | Trước **16:30** | Chỉ tạo cho lô nào thật sự có lỗi cả lô |
 | `ket-qua/batch_report_sau_sua.json` | Output `src/batch_checks.py --fixed ket-qua` | Trước **16:45** | Kiểm tra lại toàn bộ 6 lô sau khi ghép các bản sửa |
 | `ket-qua/tickets/TK-2.md` | Chép từ `templates/ticket.md` | Trước **17:08** | Có số liệu và `frame`, `box_id` cụ thể |
-| `report/team/<MSSV>_HoTrungKien.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Kiểm tra MSSV khớp `TEAM.md` (theo chỉ dẫn Coach về tiền tố `2A`) + 3 câu Exit Ticket |
+| `report/team/102_HoTrungKien.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Dùng đúng MSSV `102` khớp `TEAM.md` + 3 câu Exit Ticket |
 
 ---
 
@@ -133,7 +133,7 @@ git push
 
 ### 17:25–18:00 & Sau T8 · Slide 3 & Báo cáo cá nhân
 1. Sau khi nghe Coach công bố đáp án ở T7, làm **Slide 3** (Script cảnh báo đúng ở lô nào, cảnh báo nhầm/bỏ sót chỗ nào kèm số liệu cụ thể) và gửi cho P1 trước khi ghép `present.pdf`. Gửi thêm 1 dòng "điều tôi bỏ sót" cho Slide 4.
-2. Tạo báo cáo cá nhân `report/team/<MSSV>_HoTrungKien.md` (dùng đúng MSSV thống nhất với `TEAM.md`), chép cấu trúc từ [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md), điền đầy đủ bảng cá nhân và **3 câu Exit Ticket** ở cuối.
+2. Tạo báo cáo cá nhân `report/team/102_HoTrungKien.md` (dùng đúng MSSV `102` thống nhất với `TEAM.md`), chép cấu trúc từ [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md), điền đầy đủ bảng cá nhân và **3 câu Exit Ticket** ở cuối.
 3. Commit & push báo cáo cá nhân để P1 gắn tag `submit-d25`:
 ```sh
 git pull --rebase

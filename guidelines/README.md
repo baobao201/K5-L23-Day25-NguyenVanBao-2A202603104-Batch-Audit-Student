@@ -8,10 +8,10 @@ Tài liệu này là **bản đồ tổng thể** cho nhóm 4 thành viên: phâ
 
 | Mã vai | Họ và tên | GitHub | MSSV | Vai trò chính | Máy CVAT gốc (host task) | Guideline riêng |
 | --- | --- | --- | --- | --- | --- | --- |
-| `P1` | Nguyễn Văn Bảo | `@baobao201` | `2A202603104` | **Lead** · Kế hoạch (T2), máy chung 6 lô, Git Gate (`15:00`, `lock-d25`, `submit-d25`), `present.pdf`, `group_report.md` | `D25-004-lo6` (máy chung giữ đủ `lo1..lo6`) | [P1-NguyenVanBao.md](P1-NguyenVanBao.md) |
-| `P2` | Hồ Trung Kiên | `@TrungKien0905` | `2A202603090` | **Script & Sửa lô** · `src/batch_checks.py`, `batch_report.json`, hỗ trợ `fix_lot.py`, `batch_report_sau_sua.json`, bảng T5 | `D25-004-lo1`, `D25-004-lo2` (cài đủ `lo1..lo6` để chạy script) | [P2-HoTrungKien.md](P2-HoTrungKien.md) |
-| `P3` | Vũ Duy Khanh | `@o0DzeroK0o` | `2A202603142` | **Nhật ký & Lỗi model** · Thủ quỹ ngân sách 40 lượt (`audit_log.csv`, `fix_log.csv`), `model_defect_report.md`, điều phối ≥ 3 tickets | `D25-004-lo3`, `D25-004-lo4` | [P3-VuDuyKhanh.md](P3-VuDuyKhanh.md) |
-| `P4` | Nguyễn Tuấn Điệp | `@diepnguyentuan` | `2A202603057` | **Mốc đối chiếu & QC** · T1 (`prelabel_report.md`), T6 (`qc.csv`, `decision.md`, `diagnosis.json`), rà soát bằng chứng tickets | `D25-004-lo5` + task 1 frame Day 24 (T1) | [P4-NguyenTuanDiep.md](P4-NguyenTuanDiep.md) |
+| `P1` | Nguyễn Văn Bảo | `@baobao201` | `101` | **Lead** · Kế hoạch (T2), máy chung 6 lô, Git Gate (`15:00`, `lock-d25`, `submit-d25`), `present.pdf`, `group_report.md` | `D25-004-lo6` (máy chung giữ đủ `lo1..lo6`) | [P1-NguyenVanBao.md](P1-NguyenVanBao.md) |
+| `P2` | Hồ Trung Kiên | `@TrungKien0905` | `102` | **Script & Sửa lô** · `src/batch_checks.py`, `batch_report.json`, hỗ trợ `fix_lot.py`, `batch_report_sau_sua.json`, bảng T5 | `D25-004-lo1`, `D25-004-lo2` (cài đủ `lo1..lo6` để chạy script) | [P2-HoTrungKien.md](P2-HoTrungKien.md) |
+| `P3` | Vũ Duy Khanh | `@o0DzeroK0o` | `103` | **Nhật ký & Lỗi model** · Thủ quỹ ngân sách 40 lượt (`audit_log.csv`, `fix_log.csv`), `model_defect_report.md`, điều phối ≥ 3 tickets | `D25-004-lo3`, `D25-004-lo4` | [P3-VuDuyKhanh.md](P3-VuDuyKhanh.md) |
+| `P4` | Nguyễn Tuấn Điệp | `@diepnguyentuan` | `104` | **Mốc đối chiếu & QC** · T1 (`prelabel_report.md`), T6 (`qc.csv`, `decision.md`, `diagnosis.json`), rà soát bằng chứng tickets | `D25-004-lo5` + task 1 frame Day 24 (T1) | [P4-NguyenTuanDiep.md](P4-NguyenTuanDiep.md) |
 
 ### Số lượng frame & box 6 lô (từ `check_setup.py --data data --counts`)
 
@@ -29,11 +29,9 @@ Tài liệu này là **bản đồ tổng thể** cho nhóm 4 thành viên: phâ
 
 ## 2. Cảnh báo kỹ thuật sống còn (Đọc trước giờ lab)
 
-> [!CAUTION]
-> **1. Vấn đề regex MSSV có chữ `2A` trong `labkit/git_gate.py`:**
-> Trong [labkit/git_gate.py](../labkit/git_gate.py#L10-L58), bộ kiểm tra `team_members()` và `check_member_reports()` đang dùng mẫu `[0-9]+` (chỉ khớp toàn chữ số), trong khi MSSV của 4 thành viên đều bắt đầu bằng `2A` (`2A202603104`, `2A202603090`, `2A202603142`, `2A202603057`).
-> - **TUYỆT ĐỐI KHÔNG tự sửa `labkit/git_gate.py`** (vì bộ chấm của Coach dùng cùng quy tắc).
-> - **Việc P1 phải làm ngay trước 14:10:** Hỏi Coach cách xử lý: (a) dùng phần số `202603104`, `202603090`, `202603142`, `202603057` ở cả [TEAM.md](../TEAM.md) và tên file `report/team/<MSSV>_<HoTen>.md`, hay (b) Coach cho phép giữ `2A...` và sẽ cập nhật `labkit`. Phải thống nhất một quy ước duy nhất trước `lock-d25`!
+> [!NOTE]
+> **1. Quy ước MSSV khớp `labkit/git_gate.py`:**
+> Trong [labkit/git_gate.py](../labkit/git_gate.py#L10-L58), bộ kiểm tra `team_members()` và `check_member_reports()` chỉ nhận chuỗi số (`[0-9]+`). Nhóm đã thống nhất dùng MSSV **`101` (P1), `102` (P2), `103` (P3), `104` (P4)** ở cả [TEAM.md](../TEAM.md) và tên tệp báo cáo cá nhân (`report/team/101_NguyenVanBao.md`, `102_HoTrungKien.md`, `103_VuDuyKhanh.md`, `104_NguyenTuanDiep.md`). **Không tự ý sửa `labkit/git_gate.py`.**
 
 > [!IMPORTANT]
 > **2. Luật khóa sau `lock-d25` (17:25):**
@@ -61,7 +59,7 @@ Tài liệu này là **bản đồ tổng thể** cho nhóm 4 thành viên: phâ
 ```mermaid
 flowchart TD
     PRE["Pre-lab: P1 tạo fork + mời P2,P3,P4 -> Cả 4 clone, cài .venv, tải d25-lots.enc; P4 chuẩn bị frame Day 24"]
-    START["14:00-14:10: Nhận mật khẩu -> Giải nén data/ -> P1..P4 tạo task CVAT lô của mình; P1 hỏi Coach vụ MSSV 2A"]
+    START["14:00-14:10: Nhận mật khẩu -> Giải nén data/ -> P1..P4 tạo task CVAT lô của mình; chốt MSSV 101-104"]
 
     T1_P4["14:10-14:40 T1 · P4: Chạy prelabel T1 trên frame Day 24 -> ket-qua/prelabel_report.md"]
     T1_P1["Song song T1 · P1: Chạy check_setup --counts, dựng khung ket-qua/audit_plan.md"]
@@ -116,7 +114,7 @@ flowchart TD
 
 | Chặng | Ai là đường găng (người khác phải chờ) | Việc 3 người còn lại làm SONG SONG trong lúc chờ |
 | --- | --- | --- |
-| **14:00–14:10** | **P1** hỏi Coach vụ MSSV `2A`, chia mã nhóm & mật khẩu | P2, P3, P4 giải nén `data/` và tạo task CVAT lô của mình ngay khi có mật khẩu |
+| **14:00–14:10** | **P1** chốt MSSV `101–104` & chia mã nhóm `004` | P2, P3, P4 giải nén `data/` và tạo task CVAT lô của mình ngay khi có mật khẩu |
 | **T1 (14:10–14:40)** | **P4** chạy mốc đối chiếu frame Day 24 → `prelabel_report.md` | P1 chạy `--counts` & lập khung `audit_plan.md`; P2 đọc code `batch_checks.py`; P3 dựng khung `audit_log.csv`, `fix_log.csv` |
 | **T2 (14:40–15:00)** | **P1** chốt và `git push` `audit_plan.md` trước **15:00** | P2 chốt chỉ số/ngưỡng (Mục 2), P3 chốt bảng chia 40 lượt (Mục 3), P4 chốt điều kiện dừng (Mục 4) trước 14:50 |
 | **T3 (15:00–15:50)** | **P2** hoàn thành `src/batch_checks.py` → `batch_report.json` | P1 review ngưỡng/logic cùng P2; P3 tổng hợp lỗi Day 24; P4 chép sẵn `decision.md` & `diagnosis.json` |

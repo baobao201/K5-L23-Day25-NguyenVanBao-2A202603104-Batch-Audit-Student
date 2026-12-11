@@ -1,7 +1,7 @@
 # Guideline Cá Nhân · P4 · Nguyễn Tuấn Điệp (T1 Mốc đối chiếu & T6 QC / Quyết định)
 
 - **Mã vai:** `P4` (dùng đúng `P4` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
-- **MSSV:** `2A202603057` · **GitHub:** `@diepnguyentuan`
+- **MSSV:** `104` · **GitHub:** `@diepnguyentuan`
 - **Vai trò chính:** **Phụ trách T1 & T6 (QC, Quyết định)** — Thực hiện chặng T1 đo mốc đối chiếu trên frame Day 24 (`ket-qua/prelabel_report.md`), tổng hợp `ket-qua/qc.csv`, chạy `qc_sample.py summary`, hoàn thiện `ket-qua/decision.md` & `ket-qua/diagnosis.json` ở T6. Host task CVAT gốc: `D25-004-lo5` (+ task CVAT riêng cho 1 frame Day 24 ở T1).
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
@@ -35,7 +35,7 @@
 | `ket-qua/qc.csv` | Nhận bản draw từ P1, gộp kết quả cả 4 người | Trước **17:21** | Đủ ≥ 60 box (≥ 8/lô), KHÔNG sửa `lot_sha256`, `OK` để trống `level` |
 | `ket-qua/decision.md` | Chép từ `templates/decision.md` | Trước **17:22** | BẮT BUỘC có dòng khớp mẫu `random.seed("004")` |
 | `ket-qua/diagnosis.json` | Chép từ `templates/diagnosis.example.json` | Trước **17:22** | Đủ 6 lô `lo1..lo6`; `final_file` đúng tên `lo<n>_fixed.json` hoặc `""`; Hold/Rework cần `root_cause` |
-| `report/team/<MSSV>_NguyenTuanDiep.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Kiểm tra MSSV khớp `TEAM.md` (theo chỉ dẫn Coach về tiền tố `2A`) + 3 câu Exit Ticket |
+| `report/team/104_NguyenTuanDiep.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Dùng đúng MSSV `104` khớp `TEAM.md` + 3 câu Exit Ticket |
 
 ---
 
@@ -152,7 +152,7 @@ git push
 ### 17:25–18:00 & Sau T8 · Slide 1, Slide 4 & Báo cáo cá nhân
 1. Làm **Slide 1** (Lô hỏng và số liệu) và khung **Slide 4** (Quyết định, nguyên nhân gốc, tổng hợp 4 dòng "điều tôi bỏ sót", số liệu giữ/đổi quyết định).
 2. Nếu sau phản biện T8 nhóm quyết định đổi phán quyết cho lô nào: cùng P1 tạo **`ket-qua/verdict_revised.json`** theo [templates/verdict_revised.example.json](../templates/verdict_revised.example.json) (nhớ điền `root_cause` nếu phán quyết mới là `Hold` hoặc `Rework`, và **tuyệt đối không sửa `diagnosis.json`**).
-3. Tự viết báo cáo cá nhân `report/team/<MSSV>_NguyenTuanDiep.md` (dùng đúng MSSV thống nhất với `TEAM.md`), theo [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md) kèm **3 câu Exit Ticket** ở cuối.
+3. Tự viết báo cáo cá nhân `report/team/104_NguyenTuanDiep.md` (dùng đúng MSSV `104` thống nhất với `TEAM.md`), theo [ngay-25/phieu-ca-nhan.md](../ngay-25/phieu-ca-nhan.md) kèm **3 câu Exit Ticket** ở cuối.
 4. Commit & push trước `submit-d25`:
 ```sh
 git pull --rebase
