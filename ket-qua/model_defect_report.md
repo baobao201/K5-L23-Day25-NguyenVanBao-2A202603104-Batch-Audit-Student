@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-Trên 1.060 box trong 50 m, script gắn 516 cờ cho 456 box duy nhất ở bản gốc. Vòng 2, P3 mở hai Cyclist ở lo3 và hai Car ở lo4. Hai Car đều cắt cụm bề mặt LiDAR. Sau khi tăng ba cạnh Car 1,16 lần và giữ đáy, lo4 hết cờ L-SIZE. P3 giữ hướng gốc ở lo3 vì chưa xác nhận được đầu xe thật ở hai frame.
+Trên 1.060 box trong 50 m, script gắn 516 cờ cho 456 box duy nhất ở bản gốc. Vòng 2, P3 mở hai Cyclist ở lo3 và hai Car ở lo4. Hai Car đều cắt cụm bề mặt LiDAR. Sau khi tăng ba cạnh Car 1,16 lần và giữ đáy, lo4 hết cờ L-SIZE. Ở lo3, P3 giữ hướng gốc tại vòng 2. Sau khi P4 xác minh một Cyclist ngược hướng trên camera ở vòng 3, nhóm xoay 38 Cyclist khoảng 180° và lo3 hết cờ L-YAW.
 
 ## 2. Cờ theo lớp, khoảng cách và lô
 
@@ -37,14 +37,14 @@ Mỗi ô ghi **số box có ít nhất một cờ E2/E3/E6 trên số box của 
 
 | Lô | Giả thuyết | Bằng chứng và phép kiểm phân biệt |
 |---|---|---|
-| lo1 | quy trình | Trên 65 Cyclist đủ điểm, tâm box lệch trung vị (+0,213, −0,240) m so với điểm trong box. Kiểm tra dấu lệch ở hai phía xe cảm biến trước khi quyết định dịch cả lớp. |
+| lo1 | quy trình | Trên 65 Cyclist đủ điểm, tâm box lệch trung vị (+0,213, −0,240) m so với điểm trong box. P2 kiểm tra ba box rồi dịch 220 box (−0,40 m, +0,40 m). Độ lệch tâm Cyclist giảm còn 0,021 m. P3 kiểm hai Cyclist khác trên bản sao lo1_fixed.json ở vòng 3. Số điểm của cùng cụm bề mặt nằm trong box tăng từ 203 lên 420 ở s01f29:p13 và từ 134 lên 350 ở s01f59:p32. |
 | lo2 | Chưa quy nguyên nhân | Script trả L-NONE. Chỉ 2 Bus nằm trong 50 m. Cần xem lớp thật nếu gặp Bus kích thước bất thường. |
-| lo3 | nhãn | 7/17 cặp gần nhau lệch trên 135°. Cặp Cyclist p25 và Car p4 ở s03f14 lệch 177,3°. Dùng camera ở ít nhất hai frame để phân biệt nhãn quay ngược với xe thật đi ngược chiều. |
+| lo3 | nhãn | 7/17 cặp gần nhau lệch trên 135°. Cặp Cyclist p25 và Car p4 ở s03f14 lệch 177,3°. Ở vòng 3, P4 đối chiếu camera và xác nhận một Cyclist khác, s03f45:p2, ngược hướng 165,6°. |
 | lo4 | quy trình | Trung vị dài × rộng × cao của 135 Car là 3,540 × 1,486 × 1,274 m. Trung vị các giá trị tương ứng của năm lô kia là 4,038 × 1,737 × 1,496 m. Trong cùng lo4, 29/30 Cyclist đạt Bảng 4.3. Ưu tiên kiểm tra bước đổi tỷ lệ riêng cho Car. |
-| lo5 | Chưa quy nguyên nhân | L-NONE ở cấp lô. Lớp Pedestrian có độ lệch đáy so với nền cục bộ +0,494 m nhưng chỉ lệch +0,127 m so với đáy tham chiếu. Cần kiểm tra nền đường và vỉa hè ở từng frame. |
-| lo6 | quy trình | Đáy cao hơn nền cục bộ lần lượt +0,518 m ở Car, +0,555 m ở Cyclist và +0,873 m ở Pedestrian. Đối chiếu mặt đường thực ở các frame trước khi chọn độ dịch z. |
+| lo5 | Chưa quy nguyên nhân | L-NONE ở cấp lô. Lớp Pedestrian có độ lệch đáy so với nền cục bộ +0,494 m nhưng chỉ lệch +0,127 m so với đáy tham chiếu. P4 xác nhận hai box ma s01f40:p29 và s01f18:p9. Nhóm giữ nhãn gốc cho lo5. |
+| lo6 | quy trình | Đáy cao hơn nền cục bộ lần lượt +0,518 m ở Car, +0,555 m ở Cyclist và +0,873 m ở Pedestrian. P1 hạ 192 box xuống 0,45 m. Trung vị đáy Car so với nền còn +0,068 m. P2 tái kiểm hai box và xác nhận giữ phép sửa. |
 
-**Kết quả vòng 2.** Trên lo3, thử xoay 38 Cyclist thêm 180° đưa số cặp lệch trên 135° từ 7/17 xuống 3/17. Phép quay giữ nguyên hình hộp và hai frame chưa đủ bằng chứng xác định hướng thật. Trên lo4, áp dụng hệ số 1,16 cho 135 Car làm số box đạt Bảng 4.3 tăng từ 0 lên 71, cờ E3 giảm từ 48 xuống 1. Hai cụm điểm ở s04f07:p2 và s04f27:p1 có lần lượt 153/224 và 279/575 điểm trong box gốc. Sau sửa, các số tương ứng là 224/224 và 565/575. Cờ E2 của Car tăng từ 36 lên 39 dù trung vị đáy giữ ở −1,699 m. P4 cần kiểm tra nền ở vòng 3. [Bản lo4 đã chốt](lo4_fixed.json) · [Nhật ký mở box](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
+**Kết quả vòng 2.** Trên lo3, thử xoay 38 Cyclist thêm 180° đưa số cặp lệch trên 135° từ 7/17 xuống 3/17. Phép quay giữ nguyên hình hộp và hai frame chưa đủ bằng chứng xác định hướng thật. Trên lo4, áp dụng hệ số 1,16 cho 135 Car làm số box đạt Bảng 4.3 tăng từ 0 lên 71, cờ E3 giảm từ 48 xuống 1. Hai cụm điểm ở s04f07:p2 và s04f27:p1 có lần lượt 153/224 và 279/575 điểm trong box gốc. Sau sửa, các số tương ứng là 224/224 và 565/575. Cờ E2 của Car tăng từ 36 lên 39 dù trung vị đáy giữ ở −1,699 m. Ở vòng 3, P4 giữ phép sửa sau khi kiểm s02f06:p12 và s03f52:p14. Nhật ký ghi mức hạ đáy 0,14 m và 0,04 m, cùng lỗi nhẹ E3 về bề rộng. Với lo3, sau phép xoay, số cặp lệch trên 135° giảm từ 7/17 xuống 3/17. Nhật ký sửa vẫn ghi lo3 chưa tái kiểm trên bản sau xoay. [Bản lo4 đã chốt](lo4_fixed.json) · [Nhật ký mở box](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
 
 ## 4. So với Day 24 của nhóm 004
 
@@ -55,4 +55,4 @@ Nguồn đối chiếu là `ket-qua/gold_report.md` mục 4 và dòng `s01f52,53
 
 ## 5. Phạm vi chưa xem
 
-Bảng mục 2 dùng nhãn gốc trên cả ba dải khoảng cách. P3 đã mở bốn box thuộc lo3 và lo4. Hướng thật của hai Cyclist còn chưa rõ. Phép đo bề mặt trên hai Car chưa kiểm các lỗi E4, E5, E8 hoặc toàn bộ box bị cờ E6. Vòng 3 và QC cần dùng bản lo4 đã sửa.
+Bảng mục 2 dùng nhãn gốc trên cả ba dải khoảng cách. P3 đã mở bốn box thuộc lo3 và lo4. Hướng thật của hai Cyclist còn chưa rõ. Phép đo bề mặt trên hai Car chưa kiểm các lỗi E4, E5, E8 hoặc toàn bộ box bị cờ E6. QC dùng lo3_fixed.json và lo4_fixed.json, tương ứng 9 và 11 box trong mẫu của nhóm. Ở vòng 3 trên máy P3, hai bản sao dùng lo1_fixed.json và pre-label lo2 do P2 chốt. P3 đã kiểm bốn box mới. Đáy của lo1 s01f59:p32 và lo2 s02f22:p9 cao hơn mức nền ước lượng trong vành 4 m lần lượt 0,62 m và 0,36 m. Điểm sát box quá thưa để xác nhận E2 ở hai vị trí này.
