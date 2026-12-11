@@ -1,21 +1,21 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p36,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p8,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p13,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p35,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s01f59,p40,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s03f21,p4,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s03f49,p36,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s03f49,p42,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo1,s05f39,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,,,,
-lo2,s01f44,p2,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p27,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p32,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s04f12,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
-lo2,s05f28,p15,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,,,,
+lo1,s01f29,p36,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=879, d=40.3m, pts=48, b-gz=+0.19m, kích thước đạt Bảng 4.3, khớp điểm LiDAR sau sửa XY"
+lo1,s01f59,p8,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=337, d=16.1m, pts=408, b-gz=+0.06m, kích thước 4.30x1.76x1.46m đạt Bảng 4.3"
+lo1,s01f59,p13,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=824, d=33.7m, pts=66, b-gz=-0.23m, kích thước 1.94x0.53x1.65m đạt Bảng 4.3"
+lo1,s01f59,p35,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=205, d=22.2m, pts=96, b-gz=-0.01m, kích thước 4.18x1.75x1.49m khớp thân xe"
+lo1,s01f59,p40,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,E6,chinh,"pp_id=233, d=0.5m, box ma tự bắt xe ego tại tâm; z_span=0.67m, b-gz=+0.54m, top_gap=+0.41m"
+lo1,s03f21,p4,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=293, score=0.927, d=20.7m, pts=266, b-gz=+0.23m, khớp thân xe sau sửa XY"
+lo1,s03f49,p36,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,E2,chinh,"pp_id=611, d=17.2m, pts=92, đáy bay b-gz=+0.49m và b-gz2=+0.34m > 0.30m, top_gap=+0.36m"
+lo1,s03f49,p42,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,OK,,"pp_id=400, d=12.7m, pts=174, đứng trên vỉa hè: nền 2m cục bộ b-gz2=+0.10m, kích thước đạt Bảng 4.3"
+lo1,s05f39,p18,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P2,E6,chinh,"pp_id=299, d=0.4m, box ma tự bắt xe ego tại tâm; z_span=0.66m, b-gz=+0.43m"
+lo2,s01f44,p2,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"d=41.6m, pts=37, b-gz=-0.08m, kích thước 2.10x0.85x1.50m đạt Bảng 4.3"
+lo2,s01f44,p27,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"d=38.0m, pts=5 ở rìa xa, kích thước 4.36x1.77x1.56m đạt Bảng 4.3, top_gap=+0.07m"
+lo2,s01f44,p32,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"d=34.5m, pts=59, kích thước 4.29x1.72x1.42m đạt Bảng 4.3, top_gap=+0.15m"
+lo2,s01f44,p34,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,chinh,"d=42.1m, pts=13, kích thước 1.00x0.83x1.15m nhỏ hơn Bảng 4.3: dài -37%, cao -18%"
+lo2,s03f33,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E2,chinh,"d=28.2m, pts=73, đáy chìm b-gz=-0.58m và b-gz2=-0.58m vượt ngưỡng 0.30m, top_gap=+0.38m"
+lo2,s04f12,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"d=32.5m, pts=105, b-gz=+0.08m, kích thước 4.51x1.96x1.49m khớp cụm LiDAR"
+lo2,s05f28,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,"d=9.2m, pts=1380, nền 2m b-gz2=+0.05m khớp mặt đường, chỉ cao 2.24m vượt nhẹ cận trên 2.10m (+7%)"
+lo2,s05f28,p15,Truck,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"d=8.2m, pts=1301, nền 2m b-gz2=+0.06m, kích thước 4.35x1.93x1.55m đạt Bảng 4.3"
 lo3,s01f33,p23,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E3,chinh,"CVAT job 53, shape 6091. cam07 và cam01 thấy xe hai bánh đỗ sát lề, đỉnh box cao hơn nóc phần che của xe. Box cao 1,623 m, trong khi 126 điểm LiDAR trải 1,195 m theo chiều đứng. Từ điểm cao nhất đến nóc box còn 0,337 m, hơn 20% chiều cao box."
 lo3,s03f14,p14,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E6,chinh,"CVAT job 53, shape 6114. cam08 và cam09 cho thấy mép đường, bụi cây và cọc trong vùng gán Car. 1.223 điểm LiDAR bám dải lề và cọc, kéo dài qua biên box."
 lo3,s03f14,p23,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"CVAT job 53, shape 6123. cam09 thấy trọn sedan trắng, mặt trước box trùng phía lưới tản nhiệt. 1.144 điểm LiDAR bám sườn, nóc và đầu xe. Đáy box cách nền hai bên khoảng 0,06 m."
