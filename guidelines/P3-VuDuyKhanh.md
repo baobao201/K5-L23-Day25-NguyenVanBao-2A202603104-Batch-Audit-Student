@@ -2,7 +2,7 @@
 
 - **Mã vai:** `P3` (dùng đúng `P3` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
 - **MSSV:** `2A202603142` · **GitHub:** `@o0DzeroK0o`
-- **Vai trò chính:** **Phụ trách Nhật ký & Báo cáo lỗi model** — Thủ quỹ ngân sách **40 lượt mở box** (`audit_log.csv`, `fix_log.csv`), chạy `audit_report.py`, viết `model_defect_report.md`, viết `TK-3.md` và điều phối đủ ≥ 3 phiếu lỗi (`tickets/TK-*.md`). Host task CVAT gốc: `D25-<MÃ_NHÓM>-lo3` và `D25-<MÃ_NHÓM>-lo4`.
+- **Vai trò chính:** **Phụ trách Nhật ký & Báo cáo lỗi model** — Thủ quỹ ngân sách **40 lượt mở box** (`audit_log.csv`, `fix_log.csv`), chạy `audit_report.py`, viết `model_defect_report.md`, viết `TK-3.md` và điều phối đủ ≥ 3 phiếu lỗi (`tickets/TK-*.md`). Host task CVAT gốc: `D25-004-lo3` và `D25-004-lo4`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
 ---
@@ -59,7 +59,7 @@ curl.exe -fL -o d25-lots.enc https://github.com/VinUni-AI20k/K5-L23-Day25-Batch-
 python -c "from pathlib import Path; Path('ket-qua/tickets').mkdir(parents=True, exist_ok=True); Path('local').mkdir(exist_ok=True)"
 python -m labkit.vault unlock d25-lots.enc --out data
 python check_setup.py --data data --lots lo3 lo4 --cvat-url http://localhost:8080
-python scripts/prelabel.py create --group <NHOM> --lot 3 --lot 4 --host http://localhost:8080 --user <TAI_KHOAN>
+python scripts/prelabel.py create --group 004 --lot 3 --lot 4 --host http://localhost:8080 --user <TAI_KHOAN>
 ```
 
 ### 14:10–15:00 · T1 & T2 (Song song)
@@ -77,7 +77,7 @@ python scripts/prelabel.py create --group <NHOM> --lot 3 --lot 4 --host http://l
 ### 15:50–16:45 · T4 — 3 vòng & Thủ quỹ 40 lượt
 - **Vòng 1 (15:50–16:05):** Đọc `batch_report.json` và `flags.csv` của **`lo5`** (không mở CVAT), tóm tắt điểm nghi vấn & danh sách box nên mở bàn giao cho **P4**.
 - **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo3`, `lo4`** từ **P2**.
-  - Mở box nghi ngờ trên task `D25-<NHOM>-lo3` và `D25-<NHOM>-lo4` trên máy mình (mỗi lô nghi lỗi cả lô mở tối đa 3 box).
+  - Mở box nghi ngờ trên task `D25-004-lo3` và `D25-004-lo4` trên máy mình (mỗi lô nghi lỗi cả lô mở tối đa 3 box).
   - Nếu xác nhận lỗi cả lô, dùng `scripts/fix_lot.py` sửa (thử ra `local/` trước, kiểm tra ổn mới ghi vào `ket-qua/lo3_fixed.json` hoặc `ket-qua/lo4_fixed.json`):
     ```sh
     python scripts/fix_lot.py data/lo3/prelabel.json --out ket-qua/lo3_fixed.json --dz -0.4

@@ -2,7 +2,7 @@
 
 - **Mã vai:** `P1` (dùng đúng `P1` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
 - **MSSV:** `2A202603104` · **GitHub:** `@baobao201`
-- **Vai trò chính:** **Lead** — Chủ máy chung (giữ đủ 6 lô `data/lo1` … `data/lo6`), host task CVAT gốc `D25-<MÃ_NHÓM>-lo6`, phụ trách kế hoạch T2 (`audit_plan.md`), điều phối giờ/vòng T4, kiểm soát Git Gate (`15:00`, `lock-d25`, `submit-d25`), ghép slide `present.pdf` và hoàn thiện `group_report.md`.
+- **Vai trò chính:** **Lead** — Chủ máy chung (giữ đủ 6 lô `data/lo1` … `data/lo6`), host task CVAT gốc `D25-004-lo6`, phụ trách kế hoạch T2 (`audit_plan.md`), điều phối giờ/vòng T4, kiểm soát Git Gate (`15:00`, `lock-d25`, `submit-d25`), ghép slide `present.pdf` và hoàn thiện `group_report.md`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md) để nắm luồng toàn nhóm.
 
 ---
@@ -29,7 +29,7 @@
 
 | Đường dẫn file | Nguồn / Template | Thời hạn xong | Ghi chú quan trọng |
 | --- | --- | --- | --- |
-| `TEAM.md` | Có sẵn (đã điền sẵn) | Trước `lock-d25` | Cập nhật `<MÃ_NHÓM>` & kiểm tra cột MSSV sau khi hỏi Coach |
+| `TEAM.md` | Có sẵn (đã điền sẵn) | Trước `lock-d25` | Cập nhật `TEAM.md` (đã điền mã nhóm `004`) & kiểm tra cột MSSV sau khi hỏi Coach |
 | `ket-qua/audit_plan.md` | Chép từ `templates/audit_plan.md` | **Push trước 15:00** | Đủ ≥ 3 giả thuyết bác bỏ được bằng số, tổng ngân sách = `40` |
 | `ket-qua/lo6_fixed.json` | Output `scripts/fix_lot.py` | Trước **16:42** (chỉ tạo nếu `lo6` có lỗi cả lô) | Không tự sửa nếu `lo6` không có lỗi hàng loạt |
 | `ket-qua/tickets/TK-1.md` | Chép từ `templates/ticket.md` | Trước **17:08** | Có số liệu và ví dụ `frame`, `box_id` cụ thể |
@@ -66,13 +66,13 @@ curl -fL -o d25-lots.enc https://github.com/VinUni-AI20k/K5-L23-Day25-Batch-Audi
 3. Bật Docker CVAT local tại `http://localhost:8080`.
 
 ### 14:00–14:10 · Nhận lô, hỏi Coach & tạo task CVAT `lo6`
-1. **Hỏi Coach ngay việc quan trọng:** Cho Coach xem MSSV nhóm có tiền tố `2A` (`2A202603104`...) trong khi [labkit/git_gate.py](../labkit/git_gate.py#L36-L58) đang kiểm `[0-9]+`. Hỏi Coach xem nên giữ `2A...` hay bỏ `2A` chỉ ghi phần số ở `TEAM.md` và `report/team/<MSSV>_<HoTen>.md`. Cập nhật `TEAM.md` (điền `<MÃ_NHÓM>` và MSSV thống nhất) rồi commit & push luôn.
-2. Khi Coach đọc mật khẩu, tạo thư mục nộp/nháp, giải nén đủ 6 lô vào `data/` và tạo riêng task CVAT cho `lo6` (thay `<NHOM>` và `<TAI_KHOAN>` bằng giá trị thật):
+1. **Hỏi Coach ngay việc quan trọng:** Cho Coach xem MSSV nhóm có tiền tố `2A` (`2A202603104`...) trong khi [labkit/git_gate.py](../labkit/git_gate.py#L36-L58) đang kiểm `[0-9]+`. Hỏi Coach xem nên giữ `2A...` hay bỏ `2A` chỉ ghi phần số ở `TEAM.md` và `report/team/<MSSV>_<HoTen>.md`. Cập nhật `TEAM.md` (kiểm tra lại mã nhóm `004` và MSSV thống nhất) rồi commit & push luôn.
+2. Khi Coach đọc mật khẩu, tạo thư mục nộp/nháp, giải nén đủ 6 lô vào `data/` và tạo riêng task CVAT cho `lo6` (thay `<TAI_KHOAN>` bằng tài khoản CVAT trên máy bạn):
 ```sh
 python -c "from pathlib import Path; Path('ket-qua/tickets').mkdir(parents=True, exist_ok=True); Path('local').mkdir(exist_ok=True)"
 python -m labkit.vault unlock d25-lots.enc --out data
 python check_setup.py --data data --cvat-url http://localhost:8080
-python scripts/prelabel.py create --group <NHOM> --lot 6 --host http://localhost:8080 --user <TAI_KHOAN>
+python scripts/prelabel.py create --group 004 --lot 6 --host http://localhost:8080 --user <TAI_KHOAN>
 ```
 *(Nếu `check_setup.py` báo lệch phiên bản `cvat-sdk`, chạy đúng lệnh `pip install` mà `check_setup.py` in ra.)*
 
@@ -100,7 +100,7 @@ Cùng P2 kiểm tra logic các hàm `batch_rule_*` trong `src/batch_checks.py` (
 ### 15:50–16:45 · T4 — Điều phối 3 vòng & Xác minh
 Nhắc cả nhóm đổi vòng đúng giờ (15:50 → 16:05 → 16:30 → 16:42) và gửi mỗi lần mở box cho P3 ghi vào `audit_log.csv`:
 - **Vòng 1 (15:50–16:05):** Kéo `batch_report.json` của P2 về, đọc báo cáo của **`lo1` và `lo2`** (không mở CVAT), tóm tắt điểm bất thường bàn giao cho **P2** lúc 16:05.
-- **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo6`** từ **P4**. Mở box nghi ngờ trên task `D25-<NHOM>-lo6` (máy P1; nghi lỗi cả lô mở tối đa 3 box, nhớ gửi chi tiết cho P3 ghi `audit_log.csv`). Nếu `lo6` thật sự có lỗi cả lô, chạy lệnh sửa (tham số ví dụ, thay bằng số thực đo được):
+- **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo6`** từ **P4**. Mở box nghi ngờ trên task `D25-004-lo6` (máy P1; nghi lỗi cả lô mở tối đa 3 box, nhớ gửi chi tiết cho P3 ghi `audit_log.csv`). Nếu `lo6` thật sự có lỗi cả lô, chạy lệnh sửa (tham số ví dụ, thay bằng số thực đo được):
   ```sh
   # Chạy thử ra local/ trước nếu chưa chắc tham số:
   python scripts/fix_lot.py data/lo6/prelabel.json --out local/lo6_test.json --dz -0.4
@@ -123,9 +123,9 @@ Nhắc cả nhóm đổi vòng đúng giờ (15:50 → 16:05 → 16:30 → 16:42
 Chép `templates/ticket.md` thành `ket-qua/tickets/TK-1.md`, điền đầy đủ các trường (`Mã`, `Batch`, `Mức`, `Kiểu`, `Hiện tượng` có số, `Bằng chứng`, `Ví dụ` frame/box_id, `Tác động`, `Đề nghị`, `Đã làm`). Hỗ trợ P3 rà soát bảng nguyên nhân gốc (`nhãn`, `model`, `cảm biến`, `quy trình`) trong `model_defect_report.md`.
 
 ### 17:10–17:25 · T6 — Rút mẫu QC & Khóa bài `lock-d25` (Hạn Git 2)
-1. Ngay khi `17:10`, trên máy chung (đã có đủ `data/` và tất cả `ket-qua/lo*_fixed.json`), chạy lệnh rút mẫu QC bằng đúng `<NHOM>` làm seed:
+1. Ngay khi `17:10`, trên máy chung (đã có đủ `data/` và tất cả `ket-qua/lo*_fixed.json`), chạy lệnh rút mẫu QC bằng đúng `004` làm seed:
 ```sh
-python scripts/qc_sample.py draw data --group <NHOM> --fixed ket-qua --out ket-qua/qc.csv
+python scripts/qc_sample.py draw data --group 004 --fixed ket-qua --out ket-qua/qc.csv
 ```
 2. Push hoặc gửi `ket-qua/qc.csv` cho cả nhóm ngay lập tức. P1 chấm phần **`lo6`** trên máy mình (nhờ tìm box theo `frame` + `box_id` trong `lo6_fixed.json` hoặc `prelabel.json` để lấy `pp_id` rồi mở trong CVAT; ghi `reviewer=P1`, `code=OK` với `level` rỗng hoặc `E1–E8` với `nang`/`chinh`/`nhe`; **không sửa `lot_sha256`**). Gửi kết quả cho P4 tổng hợp trước **17:19**.
 3. Sau khi P4 hoàn tất `ket-qua/qc.csv`, `ket-qua/decision.md` và `ket-qua/diagnosis.json`, P1 pull về máy chung và chạy tuần tự bộ lệnh khóa bài lúc **17:25**:

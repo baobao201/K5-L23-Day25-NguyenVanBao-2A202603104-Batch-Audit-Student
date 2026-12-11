@@ -1,7 +1,7 @@
 
 # Báo cáo nhóm · Day 25
 
-- **Mã nhóm:** `<MÃ_NHÓM>` (điền khi Coach công bố)
+- **Mã nhóm:** `004`
 - **Lớp / Level:** `K5-L23`
 - **Điều phối & Hướng dẫn chi tiết:** [TEAM.md](../../TEAM.md) · [guidelines/README.md](../../guidelines/README.md)
 

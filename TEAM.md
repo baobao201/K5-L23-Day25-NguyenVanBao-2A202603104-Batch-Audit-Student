@@ -1,6 +1,6 @@
 # TEAM · Day 25
 
-- Mã nhóm: `<MÃ_NHÓM>` (điền khi Coach công bố, ví dụ `N03`)
+- Mã nhóm: `004`
 - Lớp: `K5-L23` (cập nhật nếu Coach công bố khác)
 
 Mỗi người có một mã vai `P1` … `P4`; dùng đúng mã này trong mọi nhật ký (`audit_log.csv`, `qc.csv`). T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
@@ -43,9 +43,9 @@ Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ
 
 | Thành viên | Mã vai | Máy CVAT gốc (host task) | Quyền dữ liệu cục bộ | Guideline chi tiết |
 | --- | --- | --- | --- | --- |
-| Nguyễn Văn Bảo (@baobao201) | `P1` | `D25-<MÃ_NHÓM>-lo6` | Máy chung: đủ `data/lo1` … `data/lo6` | [P1-NguyenVanBao.md](guidelines/P1-NguyenVanBao.md) |
-| Hồ Trung Kiên (@TrungKien0905) | `P2` | `D25-<MÃ_NHÓM>-lo1`, `D25-<MÃ_NHÓM>-lo2` | Đủ `data/lo1` … `data/lo6` để viết & chạy script | [P2-HoTrungKien.md](guidelines/P2-HoTrungKien.md) |
-| Vũ Duy Khanh (@o0DzeroK0o) | `P3` | `D25-<MÃ_NHÓM>-lo3`, `D25-<MÃ_NHÓM>-lo4` | Tối thiểu `data/lo3`, `data/lo4` (khuyến nghị đủ 6 lô) | [P3-VuDuyKhanh.md](guidelines/P3-VuDuyKhanh.md) |
-| Nguyễn Tuấn Điệp (@diepnguyentuan) | `P4` | `D25-<MÃ_NHÓM>-lo5` + task 1 frame Day 24 (T1) | Tối thiểu `data/lo5` + frame Day 24 (khuyến nghị đủ 6 lô) | [P4-NguyenTuanDiep.md](guidelines/P4-NguyenTuanDiep.md) |
+| Nguyễn Văn Bảo (@baobao201) | `P1` | `D25-004-lo6` | Máy chung: đủ `data/lo1` … `data/lo6` | [P1-NguyenVanBao.md](guidelines/P1-NguyenVanBao.md) |
+| Hồ Trung Kiên (@TrungKien0905) | `P2` | `D25-004-lo1`, `D25-004-lo2` | Đủ `data/lo1` … `data/lo6` để viết & chạy script | [P2-HoTrungKien.md](guidelines/P2-HoTrungKien.md) |
+| Vũ Duy Khanh (@o0DzeroK0o) | `P3` | `D25-004-lo3`, `D25-004-lo4` | Tối thiểu `data/lo3`, `data/lo4` (khuyến nghị đủ 6 lô) | [P3-VuDuyKhanh.md](guidelines/P3-VuDuyKhanh.md) |
+| Nguyễn Tuấn Điệp (@diepnguyentuan) | `P4` | `D25-004-lo5` + task 1 frame Day 24 (T1) | Tối thiểu `data/lo5` + frame Day 24 (khuyến nghị đủ 6 lô) | [P4-NguyenTuanDiep.md](guidelines/P4-NguyenTuanDiep.md) |
 
 Xem bản đồ luồng song song, điểm phụ thuộc (ai chờ ai) và bảng sở hữu toàn bộ file nộp tại [guidelines/README.md](guidelines/README.md).

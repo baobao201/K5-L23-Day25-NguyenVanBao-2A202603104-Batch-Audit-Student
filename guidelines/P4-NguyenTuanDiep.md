@@ -2,7 +2,7 @@
 
 - **Mã vai:** `P4` (dùng đúng `P4` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
 - **MSSV:** `2A202603057` · **GitHub:** `@diepnguyentuan`
-- **Vai trò chính:** **Phụ trách T1 & T6 (QC, Quyết định)** — Thực hiện chặng T1 đo mốc đối chiếu trên frame Day 24 (`ket-qua/prelabel_report.md`), tổng hợp `ket-qua/qc.csv`, chạy `qc_sample.py summary`, hoàn thiện `ket-qua/decision.md` & `ket-qua/diagnosis.json` ở T6. Host task CVAT gốc: `D25-<MÃ_NHÓM>-lo5` (+ task CVAT riêng cho 1 frame Day 24 ở T1).
+- **Vai trò chính:** **Phụ trách T1 & T6 (QC, Quyết định)** — Thực hiện chặng T1 đo mốc đối chiếu trên frame Day 24 (`ket-qua/prelabel_report.md`), tổng hợp `ket-qua/qc.csv`, chạy `qc_sample.py summary`, hoàn thiện `ket-qua/decision.md` & `ket-qua/diagnosis.json` ở T6. Host task CVAT gốc: `D25-004-lo5` (+ task CVAT riêng cho 1 frame Day 24 ở T1).
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
 ---
@@ -33,7 +33,7 @@
 | `ket-qua/lo5_fixed.json` | Output `scripts/fix_lot.py` | Trước **16:30** | Chỉ tạo nếu `lo5` thật sự có lỗi cả lô |
 | `ket-qua/tickets/TK-4.md` | Chép từ `templates/ticket.md` (tùy chọn) | Trước **17:08** | Viết thêm nếu phát hiện vấn đề thứ 4 hoặc rà soát bằng chứng cho `TK-1..TK-3` |
 | `ket-qua/qc.csv` | Nhận bản draw từ P1, gộp kết quả cả 4 người | Trước **17:21** | Đủ ≥ 60 box (≥ 8/lô), KHÔNG sửa `lot_sha256`, `OK` để trống `level` |
-| `ket-qua/decision.md` | Chép từ `templates/decision.md` | Trước **17:22** | BẮT BUỘC có dòng khớp mẫu `random.seed("<MÃ_NHÓM>")` |
+| `ket-qua/decision.md` | Chép từ `templates/decision.md` | Trước **17:22** | BẮT BUỘC có dòng khớp mẫu `random.seed("004")` |
 | `ket-qua/diagnosis.json` | Chép từ `templates/diagnosis.example.json` | Trước **17:22** | Đủ 6 lô `lo1..lo6`; `final_file` đúng tên `lo<n>_fixed.json` hoặc `""`; Hold/Rework cần `root_cause` |
 | `report/team/<MSSV>_NguyenTuanDiep.md` | Theo `ngay-25/phieu-ca-nhan.md` | Trước `submit-d25` | Kiểm tra MSSV khớp `TEAM.md` (theo chỉ dẫn Coach về tiền tố `2A`) + 3 câu Exit Ticket |
 
@@ -68,7 +68,7 @@ curl.exe -fL -o d25-lots.enc https://github.com/VinUni-AI20k/K5-L23-Day25-Batch-
 python -c "from pathlib import Path; Path('ket-qua/tickets').mkdir(parents=True, exist_ok=True); Path('local').mkdir(exist_ok=True)"
 python -m labkit.vault unlock d25-lots.enc --out data
 python check_setup.py --data data --lots lo5 --cvat-url http://localhost:8080
-python scripts/prelabel.py create --group <NHOM> --lot 5 --host http://localhost:8080 --user <TAI_KHOAN>
+python scripts/prelabel.py create --group 004 --lot 5 --host http://localhost:8080 --user <TAI_KHOAN>
 ```
 
 ### 14:10–14:40 · T1 — Đo mốc đối chiếu (Trọng tâm của P4)
@@ -104,12 +104,12 @@ Soạn **Mục 4 (Khi nào dừng, khi nào kết luận)** của `audit_plan.md
 - Kết luận lỗi cả lô khi cùng một mã `L-*` lặp lại trên cùng class với độ lệch vượt ngưỡng và xác nhận được trên ≥ 2–3 box đã mở.
 
 ### 15:00–15:50 · T3 (Chuẩn bị sẵn khung T6)
-- Chép `templates/decision.md` → `ket-qua/decision.md` (điền sẵn dòng `Seed QC: random.seed("<NHOM>")`).
-- Chép `templates/diagnosis.example.json` → `ket-qua/diagnosis.json`, mở rộng sẵn khung đủ 6 khóa `"lo1"`, `"lo2"`, `"lo3"`, `"lo4"`, `"lo5"`, `"lo6"` và `"group": "<NHOM>"`.
+- Chép `templates/decision.md` → `ket-qua/decision.md` (điền sẵn dòng `Seed QC: random.seed("004")`).
+- Chép `templates/diagnosis.example.json` → `ket-qua/diagnosis.json`, mở rộng sẵn khung đủ 6 khóa `"lo1"`, `"lo2"`, `"lo3"`, `"lo4"`, `"lo5"`, `"lo6"` và `"group": "004"`.
 
 ### 15:50–16:45 · T4 — 3 vòng & Chuẩn bị dữ liệu cho `diagnosis.json`
 - **Vòng 1 (15:50–16:05):** Đọc `ket-qua/batch_report.json` cho **`lo6`** (không mở CVAT), tóm tắt bàn giao cho **P1** lúc 16:05.
-- **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo5`** từ **P3**. Mở box nghi ngờ trên task `D25-<NHOM>-lo5` (nhớ gửi dòng log cho P3). Nếu xác nhận lỗi cả lô, chạy `fix_lot.py`:
+- **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo5`** từ **P3**. Mở box nghi ngờ trên task `D25-004-lo5` (nhớ gửi dòng log cho P3). Nếu xác nhận lỗi cả lô, chạy `fix_lot.py`:
   ```sh
   python scripts/fix_lot.py data/lo5/prelabel.json --out ket-qua/lo5_fixed.json --dz -0.4
   ```
@@ -134,7 +134,7 @@ python scripts/qc_sample.py summary ket-qua/qc.csv --data data --fixed ket-qua
 ```
 5. Hoàn thiện **`ket-qua/decision.md`**:
    - Ghi đủ bảng 6 lô (`Quyết định`, `Lỗi hàng loạt`, `Số lỗi chinh`, `Số lỗi nang`, `Nguyên nhân gốc`, `Số liệu`).
-   - Phải có đúng chuỗi `random.seed("<NHOM>")` và số box đã kiểm (`>= 60` hoặc số thực tế nếu toàn tập < 60).
+   - Phải có đúng chuỗi `random.seed("004")` và số box đã kiểm (`>= 60` hoặc số thực tế nếu toàn tập < 60).
 6. Hoàn thiện **`ket-qua/diagnosis.json`** đủ 6 lô `lo1..lo6` (tham khảo [templates/diagnosis.example.json](../templates/diagnosis.example.json)):
    - `flag`: `true` nếu `type != "L-NONE"`, ngược lại `false` (hai trường phải khớp nhau).
    - `type`: một trong `L-YAW`, `L-SIZE`, `L-Z`, `L-XY`, `L-OTHER`, `L-NONE`.

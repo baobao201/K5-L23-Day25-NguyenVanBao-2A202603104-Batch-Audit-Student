@@ -2,7 +2,7 @@
 
 - **Mã vai:** `P2` (dùng đúng `P2` trong mọi nhật ký `audit_log.csv`, `qc.csv`)
 - **MSSV:** `2A202603090` · **GitHub:** `@TrungKien0905`
-- **Vai trò chính:** **Phụ trách Script** — Phát triển quy tắc đo cả lô trong `src/batch_checks.py`, chạy `batch_report.json`, `flags.csv`, viết `script_note.md`, chạy `batch_report_sau_sua.json`, hỗ trợ nhóm dùng `scripts/fix_lot.py` (tạo `src/fix_lot.py` chỉ khi có chỉnh sửa code công cụ). Host task CVAT gốc: `D25-<MÃ_NHÓM>-lo1` và `D25-<MÃ_NHÓM>-lo2`.
+- **Vai trò chính:** **Phụ trách Script** — Phát triển quy tắc đo cả lô trong `src/batch_checks.py`, chạy `batch_report.json`, `flags.csv`, viết `script_note.md`, chạy `batch_report_sau_sua.json`, hỗ trợ nhóm dùng `scripts/fix_lot.py` (tạo `src/fix_lot.py` chỉ khi có chỉnh sửa code công cụ). Host task CVAT gốc: `D25-004-lo1` và `D25-004-lo2`.
 - **Bản đồ nhóm:** Xem [guidelines/README.md](README.md).
 
 ---
@@ -64,7 +64,7 @@ P2 cần **đủ 6 lô** trong `data/` để viết và chạy `src/batch_checks
 python -c "from pathlib import Path; Path('ket-qua/tickets').mkdir(parents=True, exist_ok=True); Path('local').mkdir(exist_ok=True)"
 python -m labkit.vault unlock d25-lots.enc --out data
 python check_setup.py --data data --cvat-url http://localhost:8080
-python scripts/prelabel.py create --group <NHOM> --lot 1 --lot 2 --host http://localhost:8080 --user <TAI_KHOAN>
+python scripts/prelabel.py create --group 004 --lot 1 --lot 2 --host http://localhost:8080 --user <TAI_KHOAN>
 ```
 
 ### 14:10–15:00 · T1 & T2 (Song song)
@@ -97,7 +97,7 @@ git push
 ### 15:50–16:45 · T4 — 3 vòng & Sửa lô
 - **Vòng 1 (15:50–16:05):** Đọc `ket-qua/batch_report.json` và `ket-qua/flags.csv` cho **`lo3`, `lo4`** (không mở CVAT). Tóm tắt: class nào có cờ, ngưỡng lệch bao nhiêu, đề xuất tối đa 2–3 box cụ thể (`frame`, `box_id`) cần mở, bàn giao cho **P3** lúc 16:05.
 - **Vòng 2 (16:05–16:30):** Nhận tóm tắt **`lo1`, `lo2`** từ **P1**.
-  - Mở box nghi ngờ trên task `D25-<NHOM>-lo1`, `D25-<NHOM>-lo2` ở máy mình. **Mỗi lần mở box phải nhắn ngay cho P3** các trường: `lot, frame, box_id, class, pass=2, reviewer=P2, opened=Y, code, level, scope, fixed, note`.
+  - Mở box nghi ngờ trên task `D25-004-lo1`, `D25-004-lo2` ở máy mình. **Mỗi lần mở box phải nhắn ngay cho P3** các trường: `lot, frame, box_id, class, pass=2, reviewer=P2, opened=Y, code, level, scope, fixed, note`.
   - Nếu có lỗi cả lô, thử tham số sửa ra `local/` trước, kiểm tra bằng `batch_checks.py` hoặc trực quan trong CVAT, thấy cải thiện mới xuất ra `ket-qua/lo<n>_fixed.json`:
     ```sh
     # Ví dụ sửa độ cao z cho Car ở lo1:

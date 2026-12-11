@@ -8,10 +8,22 @@ Tài liệu này là **bản đồ tổng thể** cho nhóm 4 thành viên: phâ
 
 | Mã vai | Họ và tên | GitHub | MSSV | Vai trò chính | Máy CVAT gốc (host task) | Guideline riêng |
 | --- | --- | --- | --- | --- | --- | --- |
-| `P1` | Nguyễn Văn Bảo | `@baobao201` | `2A202603104` | **Lead** · Kế hoạch (T2), máy chung 6 lô, Git Gate (`15:00`, `lock-d25`, `submit-d25`), `present.pdf`, `group_report.md` | `D25-<MÃ_NHÓM>-lo6` (máy chung giữ đủ `lo1..lo6`) | [P1-NguyenVanBao.md](P1-NguyenVanBao.md) |
-| `P2` | Hồ Trung Kiên | `@TrungKien0905` | `2A202603090` | **Script & Sửa lô** · `src/batch_checks.py`, `batch_report.json`, hỗ trợ `fix_lot.py`, `batch_report_sau_sua.json`, bảng T5 | `D25-<MÃ_NHÓM>-lo1`, `D25-<MÃ_NHÓM>-lo2` (cài đủ `lo1..lo6` để chạy script) | [P2-HoTrungKien.md](P2-HoTrungKien.md) |
-| `P3` | Vũ Duy Khanh | `@o0DzeroK0o` | `2A202603142` | **Nhật ký & Lỗi model** · Thủ quỹ ngân sách 40 lượt (`audit_log.csv`, `fix_log.csv`), `model_defect_report.md`, điều phối ≥ 3 tickets | `D25-<MÃ_NHÓM>-lo3`, `D25-<MÃ_NHÓM>-lo4` | [P3-VuDuyKhanh.md](P3-VuDuyKhanh.md) |
-| `P4` | Nguyễn Tuấn Điệp | `@diepnguyentuan` | `2A202603057` | **Mốc đối chiếu & QC** · T1 (`prelabel_report.md`), T6 (`qc.csv`, `decision.md`, `diagnosis.json`), rà soát bằng chứng tickets | `D25-<MÃ_NHÓM>-lo5` + task 1 frame Day 24 (T1) | [P4-NguyenTuanDiep.md](P4-NguyenTuanDiep.md) |
+| `P1` | Nguyễn Văn Bảo | `@baobao201` | `2A202603104` | **Lead** · Kế hoạch (T2), máy chung 6 lô, Git Gate (`15:00`, `lock-d25`, `submit-d25`), `present.pdf`, `group_report.md` | `D25-004-lo6` (máy chung giữ đủ `lo1..lo6`) | [P1-NguyenVanBao.md](P1-NguyenVanBao.md) |
+| `P2` | Hồ Trung Kiên | `@TrungKien0905` | `2A202603090` | **Script & Sửa lô** · `src/batch_checks.py`, `batch_report.json`, hỗ trợ `fix_lot.py`, `batch_report_sau_sua.json`, bảng T5 | `D25-004-lo1`, `D25-004-lo2` (cài đủ `lo1..lo6` để chạy script) | [P2-HoTrungKien.md](P2-HoTrungKien.md) |
+| `P3` | Vũ Duy Khanh | `@o0DzeroK0o` | `2A202603142` | **Nhật ký & Lỗi model** · Thủ quỹ ngân sách 40 lượt (`audit_log.csv`, `fix_log.csv`), `model_defect_report.md`, điều phối ≥ 3 tickets | `D25-004-lo3`, `D25-004-lo4` | [P3-VuDuyKhanh.md](P3-VuDuyKhanh.md) |
+| `P4` | Nguyễn Tuấn Điệp | `@diepnguyentuan` | `2A202603057` | **Mốc đối chiếu & QC** · T1 (`prelabel_report.md`), T6 (`qc.csv`, `decision.md`, `diagnosis.json`), rà soát bằng chứng tickets | `D25-004-lo5` + task 1 frame Day 24 (T1) | [P4-NguyenTuanDiep.md](P4-NguyenTuanDiep.md) |
+
+### Số lượng frame & box 6 lô (từ `check_setup.py --data data --counts`)
+
+| Lô | Số frame | Car | Cyclist | Pedestrian | Truck | Bus | Tổng box | Ghi chú đặc biệt cho T2/T3 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| `lo1` | 6 | 142 | 69 | 9 | 0 | 0 | **220** | Lô nhiều box nhất (đặc biệt `Cyclist` = 69) |
+| `lo2` | 6 | 82 | 34 | 14 | 11 | 4 | **145** | **Lô duy nhất có `Bus` (4 < 5) và `Truck` (11)** |
+| `lo3` | 6 | 138 | 38 | 7 | 0 | 0 | **183** | Chủ yếu `Car` & `Cyclist` |
+| `lo4` | 6 | 135 | 30 | 5 | 0 | 0 | **170** | `Pedestrian` ít (5) |
+| `lo5` | 6 | 123 | 49 | 10 | 0 | 0 | **182** | Đủ mẫu cho `Car`, `Cyclist`, `Pedestrian` |
+| `lo6` | 6 | 128 | 59 | 5 | 0 | 0 | **192** | `Pedestrian` ít (5) |
+| **Tổng** | **36** | **748** | **279** | **50** | **11** | **4** | **1.092** | `Car` & `Cyclist` đủ mẫu ở cả 6 lô |
 
 ---
 
