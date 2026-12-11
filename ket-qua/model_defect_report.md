@@ -55,6 +55,8 @@ Nguồn đối chiếu là `ket-qua/gold_report.md` mục 4 và dòng `s01f52,53
 
 ## 5. Phạm vi chưa xem
 
+Mẫu QC rút với seed `004` có những dải khoảng cách chưa được đại diện. Ở lo3, cả 3 Cyclist được chấm đều ở dải 15 đến dưới 30 m. Mẫu chưa có Cyclist nào trong số 9 box dưới 15 m hoặc 14 box từ 30 đến 50 m. Ở lo4, mẫu chưa có Pedestrian nào trong số 5 box đủ điều kiện (2 ở dải 15 đến dưới 30 m và 3 ở dải 30 đến 50 m). Kết quả QC của hai lô vì vậy chưa xác nhận được hướng Cyclist và độ cao đáy Pedestrian ở các dải tương ứng. [Mẫu QC](qc.csv) · [Nhãn lo3](lo3_fixed.json) · [Nhãn lo4](lo4_fixed.json)
+
 Bảng mục 2 dùng nhãn gốc trên cả ba dải khoảng cách. Ở vòng 2, P3 mở bốn box thuộc lo3 và lo4. Hướng thật của hai Cyclist còn chưa rõ. Phép đo bề mặt trên hai Car chỉ kiểm độ khớp hình học. Ở vòng 3 trên máy P3, hai bản sao dùng lo1_fixed.json và pre-label lo2 do P2 chốt. P3 đã kiểm bốn box mới. Đáy của lo1 s01f59:p32 và lo2 s02f22:p9 cao hơn mức nền ước lượng trong vành 4 m lần lượt 0,62 m và 0,36 m. Điểm sát box quá thưa để xác nhận E2 ở hai vị trí này.
 
 **Đối chiếu bổ sung ở T6.** P3 chấm đủ 9 box trên lo3_fixed.json và 11 box trên lo4_fixed.json. Ba box Car của lo3 là E6. Ở `s03f14:p14`, 1.223 điểm LiDAR bám lề đường và cọc. Ở `s03f45:p19`, 17 điểm rời rạc nằm trong vùng cây bụi. Ở `s05f12:p25`, cả 160 điểm dồn vào dải 0,66 m ở mép box và chiếu lên cụm xe hai bánh. Cả ba trường hợp minh họa vì sao phải kiểm vật thể trên camera trước khi dùng số điểm để kết luận. Mẫu được rút từ các box có sẵn nên chưa đo được tỷ lệ vật thể bị bỏ sót (E5). [Bằng chứng camera và LiDAR ghi ở từng dòng QC](qc.csv)

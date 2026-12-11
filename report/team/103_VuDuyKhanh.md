@@ -26,6 +26,8 @@ Nhóm 004 · P3 · mã nộp 103 theo TEAM.md · MSSV 2A202603142. Tôi phụ tr
 
 ## Nội dung bàn giao cho nhóm
 
+P1 có thể ghép hai trang của tệp PowerPoint vào vị trí 2 và 5 trong bài trình bày chung. Trang đầu có bảng ngân sách, trang sau có ví dụ đối chiếu hướng xe. [Tải slide 2 và 5 của P3](103_Slides_2_5.pptx)
+
 - **Slide 2 · Ngân sách.** Nhóm dùng 25/40 lượt, còn 15. Theo thứ tự lo1 đến lo6, số lượt là **5, 4, 4, 4, 3, 5**. Theo người, P1 dùng 3 lượt, P2 dùng 7, P3 dùng 8 và P4 dùng 7. Tám lượt của tôi chia đều cho vòng 2 và vòng 3. Hai mươi box QC ở T6 được tính riêng. [Nhật ký mở box](../../ket-qua/audit_log.csv)
 - **Slide 5 · Khi nào có thể tin hướng xe do model gán?** Dùng góc lệch với xe lân cận để chọn mẫu, rồi xác định đầu xe trên camera. Xoay box 180° vẫn giữ nguyên đường bao khi nhìn từ trên. Sau khi nhóm xoay 38 Cyclist của lo3, số cặp Cyclist–Car lệch trên 135° giảm từ 7/17 xuống 3/17. [Nhật ký sửa](../../ket-qua/fix_log.csv)
 - **Báo cáo lỗi model.** Tôi tổng hợp cờ theo lớp và khoảng cách, đối chiếu hai điểm yếu từ Day 24 và lập TK-3 cho lỗi kích thước Car ở lo4. Nhóm đã có ba phiếu TK-1, TK-2 và TK-3. [Báo cáo lỗi model](../../ket-qua/model_defect_report.md) · [Phiếu TK-3](../../ket-qua/tickets/TK-3.md)
